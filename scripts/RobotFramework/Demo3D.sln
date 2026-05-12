@@ -1,0 +1,17 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2015
+Project("{094D6E4C-1ECB-4412-B74B-20C61D57C03E}") = "RobotFramework", "RobotFramework.csproj", "{094D6E4C-1ECB-4412-B74B-20C61D57C03E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{094D6E4C-1ECB-4412-B74B-20C61D57C03E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{094D6E4C-1ECB-4412-B74B-20C61D57C03E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

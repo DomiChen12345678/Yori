@@ -1,0 +1,15 @@
+{
+  "Key": {
+    "Key": "b5f2f7fe-409c-4335-b737-53abc385f581",
+    "IsNull": false
+  },
+  "DefaultLicense": null,
+  "NativeSourcePaths": [
+    "Wiring.csproj",
+    "Wiring.dll",
+    "Wiring.xml",
+    "Resources"
+  ],
+  "Created": "2016-04-24T17:17:41.2997448Z",
+  "Modified": "2025-11-14T06:28:37.6184907Z"
+}

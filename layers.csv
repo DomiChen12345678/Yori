@@ -1,0 +1,8 @@
+Name,Visible,Color,Presets
+Controllers,True,#00FF00,{}
+ProximitySensor_ORG,True,#FFFFFF,{}
+RobotORG,False,#00FF00,{}
+Tool,True,#FFFF00,{}
+Work,False,#FF0000,{}
+Work_Pos,False,#00FF00,{}
+Worker,False,#FFFF00,{}

@@ -1,0 +1,49 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2015
+Project("{094D6E4C-1ECB-4412-B74B-20C61D57C03E}") = "RobotFramework", "RobotFramework\RobotFramework.csproj", "{094D6E4C-1ECB-4412-B74B-20C61D57C03E}"
+EndProject
+Project("{8B7E910A-2FFB-470E-8BEE-B51BC3FEE6A7}") = "XamlAnimatedGif", "XamlAnimatedGif\XamlAnimatedGif.csproj", "{8B7E910A-2FFB-470E-8BEE-B51BC3FEE6A7}"
+EndProject
+Project("{97586966-FAB3-4BDB-9CEE-BC9CC31F421C}") = "SyncProperty", "SyncProperty.csproj", "{97586966-FAB3-4BDB-9CEE-BC9CC31F421C}"
+EndProject
+Project("{34BA961E-C3F8-4090-9B3A-8BD37A95A796}") = "NativeObject", "NativeObject.csproj", "{34BA961E-C3F8-4090-9B3A-8BD37A95A796}"
+EndProject
+Project("{2696F739-4BFF-4800-83C4-26C2CB655BA0}") = "ComponentUtils", "ComponentUtils.csproj", "{2696F739-4BFF-4800-83C4-26C2CB655BA0}"
+EndProject
+Project("{84F06244-0B61-47A9-8E97-6967564C39F9}") = "CITM", "CITM\CITM.csproj", "{84F06244-0B61-47A9-8E97-6967564C39F9}"
+EndProject
+Project("{5C4CD6C9-C0AF-4A8B-8592-39E45BC7BD9F}") = "HondaWorkCreator", "HondaWorkCreator.csproj", "{5C4CD6C9-C0AF-4A8B-8592-39E45BC7BD9F}"
+EndProject
+Project("{B5F2F7FE-409C-4335-B737-53ABC385F581}") = "Wiring", "Wiring\Wiring.csproj", "{B5F2F7FE-409C-4335-B737-53ABC385F581}"
+EndProject
+Project("{E6845388-C185-4E5F-ABBB-B8B4CCC11A27}") = "WiringComponents", "WiringComponents\WiringComponents.csproj", "{E6845388-C185-4E5F-ABBB-B8B4CCC11A27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{094D6E4C-1ECB-4412-B74B-20C61D57C03E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{094D6E4C-1ECB-4412-B74B-20C61D57C03E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B7E910A-2FFB-470E-8BEE-B51BC3FEE6A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B7E910A-2FFB-470E-8BEE-B51BC3FEE6A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97586966-FAB3-4BDB-9CEE-BC9CC31F421C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97586966-FAB3-4BDB-9CEE-BC9CC31F421C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34BA961E-C3F8-4090-9B3A-8BD37A95A796}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34BA961E-C3F8-4090-9B3A-8BD37A95A796}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2696F739-4BFF-4800-83C4-26C2CB655BA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2696F739-4BFF-4800-83C4-26C2CB655BA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84F06244-0B61-47A9-8E97-6967564C39F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84F06244-0B61-47A9-8E97-6967564C39F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4CD6C9-C0AF-4A8B-8592-39E45BC7BD9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4CD6C9-C0AF-4A8B-8592-39E45BC7BD9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5F2F7FE-409C-4335-B737-53ABC385F581}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5F2F7FE-409C-4335-B737-53ABC385F581}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6845388-C185-4E5F-ABBB-B8B4CCC11A27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6845388-C185-4E5F-ABBB-B8B4CCC11A27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,707 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Wiring</name>
+    </assembly>
+    <members>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RefreshWiringDiagram(Demo3D.Visuals.Document)">
+            <summary>
+            Forces a full refresh of the wiring diagram. 
+            This completely clears and redraws the wiring diagram.
+            You should use this method every time you use the API to ensure that updates are shown.
+            </summary>
+            <param name="document">The current document for the model.</param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RefreshWiringDiagram(Demo3D.Visuals.Document,Demo3D.Visuals.Visual)">
+            <summary>
+            Forces a partial of the wiring diagram, only for a specified layer 
+            This completely clears and redraws the chosen layer
+            You should use this method every time you use the API to ensure that updates are shown.
+            </summary>
+            <param name="document">The current document for the model.</param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.AllowImpossibleWiringConnections(Demo3D.Visuals.Document)">
+            <summary>
+            Returns if impossible connections are allowed, or if they are cleaned up. See property on the Wiring Diagram
+            </summary>
+            <param name="document">The current document for the model.</param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceWidget(Demo3D.Visuals.Visual,Demo3D.WiringDiagram.WiringActions.Widgets,System.Double,System.Double)">
+            <summary>
+            Place a wiring widget into the diagram at a set location.
+            The list of wiring widgets is provided in the Widgets enum.
+            These widgets create a small invisible visual as a child to current layer, which holds the properties and script.
+            This widget is deleted when the widget is removed from the diagram.
+            </summary>
+            <param name="layer">
+            The layer you want to place the widget inside of. 
+            This method creates a small invisible visual as a child to the layer, which holds the properties and script.
+            This should be the scene if you want to place the visual on the top layer.
+            </param>
+            <param name="widget">
+            The type of widget to create
+            </param>
+            <param name="locationX">
+            The horizontal position. 
+            Note that the zero position is the left rail. 
+            Negative positions are not accepted.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+            <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.VisualReference,System.Double,System.Double,System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.VisualReference,System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.Visual,System.Windows.Point)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.Visual,System.Windows.Point,System.Windows.Size)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.Visual,System.Windows.Point,System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.VisualReference,System.Double,System.Double,System.Windows.Size)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Double,System.Double)" -->
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Windows.Point)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            This is always placed inside the layer of the visual which contains the property.
+            The size of  property diagram items is fixed.
+            Use the PlaceOnRail methods to put the property on a rail.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="location">
+            The position to place the diagram item.  
+            Negative x or y positions are not accepted.
+            Use the PlaceOnRail method to put the property on a rail.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.BindableItem,System.Double,System.Double,System.Int32)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            This is always placed inside the layer of the visual which contains the property.
+            The size of  property diagram items is fixed.
+            Use the PlaceOnRail methods to put the property on a rail.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="locationX">
+            The horizontal position.  
+            Negative positions are not accepted.
+            Use the PlaceOnRail method to put the property on a rail.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceInWiringDiagram(Demo3D.Visuals.BindableItem,System.Windows.Point,System.Int32)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            This is always placed inside the layer of the visual which contains the property.
+            The size of  property diagram items is fixed.
+            Use the PlaceOnRail methods to put the property on a rail.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="location">
+            The position to place the diagram item.  
+            Negative x or y positions are not accepted.
+            Use the PlaceOnRail method to put the property on a rail.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram(Demo3D.Visuals.Visual,System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram(Demo3D.Visuals.Visual,System.Windows.Point)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram(Demo3D.Visuals.BindableItem,System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram(Demo3D.Visuals.BindableItem,System.Windows.Point,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Windows.Point,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram(Demo3D.Visuals.Visual,System.Double,System.Double)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram(Demo3D.Visuals.Visual,System.Windows.Point)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram(Demo3D.Visuals.BindableItem,System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Double,System.Double,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram(Demo3D.Visuals.BindableItem,System.Windows.Point,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.MoveRelativeInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},System.Windows.Point,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.SwapPositionsInWiringDiagram(Demo3D.Visuals.Visual,Demo3D.Visuals.Visual)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.SwapPositionsInWiringDiagram(Demo3D.Visuals.BindableItem,Demo3D.Visuals.BindableItem,System.Int32,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.SwapPositionsInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},Demo3D.Native.CustomPropertyValue{``0},System.Int32,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.SetWiringDiagramRailSpacing(Demo3D.Visuals.Visual,System.Int32)" -->
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnLeftRail``1(Demo3D.Native.CustomPropertyValue{``0},System.Double,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the left rail, inside the layer of the visual which holds the property.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnLeftRail(Demo3D.Visuals.BindableItem,System.Double,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the left rail, inside the layer of the visual which holds the property.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.PlaceOnLeftRail``1(Demo3D.Native.CustomPropertyValue{``0},System.Int32,System.Boolean)" -->
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnLeftRail(Demo3D.Visuals.BindableItem,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the left rail, inside the layer of the visual which holds the property.
+            This method tries to place the property in a resonable location. It places it just below the lowest property which is already on the rail.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnRightRail``1(Demo3D.Native.CustomPropertyValue{``0},System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the right rail, inside the layer of the visual which holds the property.
+            This method tries to place the property in a resonable location. It places it just below the lowest property which is already on the rail.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnRightRail(Demo3D.Visuals.BindableItem,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the right rail, inside the layer of the visual which holds the property.
+            This method tries to place the property in a resonable location. It places it just below the lowest property which is already on the rail.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnRightRail``1(Demo3D.Native.CustomPropertyValue{``0},System.Double,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the right rail, inside the layer of the visual which holds the property.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.PlaceOnRightRail(Demo3D.Visuals.BindableItem,System.Double,System.Int32,System.Boolean)">
+            <summary>
+            Find the wiring diagram item for a property. If one does not exist then create a new diagram item for the property.
+            Place the property on the right rail, inside the layer of the visual which holds the property.
+            The size of  property diagram items is fixed.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="property">
+            The property to position in the diagram.
+            </param>
+            <param name="locationY">
+            The vertical position. 
+            Note that zero is the very top of the diagram, with positive numbers going down on the screen. 
+            Negative numbers are not accepted.
+            </param>
+            <param name="instance">
+            Instance 0 has both an input and an output connection. Other instances only have an output connector. 
+            This allows the property to be placed in multiple locations on the diagram.
+            </param>
+            <param name="mirror">
+            If false, the input is on the left and the output on the right. If true, the output is on the left and the input on the right.
+            </param>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.IsOnLeftRail``1(Demo3D.Native.CustomPropertyValue{``0})" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.IsOnLeftRail(Demo3D.Visuals.BindableItem)" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.IsOnRightRail``1(Demo3D.Native.CustomPropertyValue{``0})" -->
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.IsOnRightRail(Demo3D.Visuals.BindableItem)" -->
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IndexOnLeftRail``1(Demo3D.Native.CustomPropertyValue{``0})">
+            <summary>
+            Returns the index number of the connection point on the rails, or -1 if it is not on the rails
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IndexOnLeftRail(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Returns the index number of the connection point on the rails, or -1 if it is not on the rails
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.CountOnLeftRail(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the number of connection points on the rail
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.CountOnRightRail(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the number of connection points on the rail
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectionPositionOnInternalLeftRail(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Gets the Y co-ordinate of the spur of a property item on the internal left rail (i.e. inside the layer for the property's visual).
+            </summary>
+            <param name="property">The property whose diagram item to get the location of.</param>
+            <returns>The Y co-ordinate of the property item's spur, or -1 if the item is not on the left rail.</returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectionPositionOnExternalLeftRail(Demo3D.Visuals.BindableItem,Demo3D.WiringDiagram.WiringView)">
+            <summary>
+            Gets the Y co-ordinate of the connection point of a property on the external left rail (i.e. on the visual diagram item), relative to the visual diagram item.
+            </summary>
+            <param name="property">The property whose connection point to get the relative Y co-ordinate of.</param>
+            <param name="view">The <see cref="T:Demo3D.WiringDiagram.WiringView"/> containing the visual.</param>
+            <returns>The Y co-ordinate of the property's connection point, or -1 if the item is not on the left rail.</returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IndexOnRightRail``1(Demo3D.Native.CustomPropertyValue{``0})">
+            <summary>
+            Returns the index number of the connection point on the rails, or -1 if it is not on the rails
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IndexOnRightRail(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Returns the index number of the connection point on the rails, or -1 if it is not on the rails
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectionPositionOnInternalRightRail(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Gets the Y co-ordinate of the spur of a property item on the internal right rail (i.e. inside the layer for the property's visual).
+            </summary>
+            <param name="property">The property whose diagram item to get the location of.</param>
+            <returns>The Y co-ordinate of the property item's spur, or -1 if the item is not on the right rail.</returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectionPositionOnExternalRightRail(Demo3D.Visuals.BindableItem,Demo3D.WiringDiagram.WiringView)">
+            <summary>
+            Gets the Y co-ordinate of the connection point of a property on the external right rail (i.e. on the visual diagram item), relative to the visual diagram item.
+            </summary>
+            <param name="property">The property whose connection point to get the relative Y co-ordinate of.</param>
+            <param name="view">The <see cref="T:Demo3D.WiringDiagram.WiringView"/> containing the visual.</param>
+            <returns>The Y co-ordinate of the property's connection point, or -1 if the item is not on the right rail.</returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RemoveFromRails``1(Demo3D.Native.CustomPropertyValue{``0},System.Int32)">
+            <summary>
+            Removes a property item from one of the rails. If instance paremeter is not specifed then all instances are removed.
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RemoveFromRails(Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Removes a property item from one of the rails. If instance paremeter is not specifed then all instances are removed.
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RoundToMultipleOfTwenty(System.Double)">
+            <summary>
+            Round a value to a multiple of 20. The Wiring Diagram grid is in units of 20.
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ResizeInWiringDiagram(Demo3D.Visuals.Visual,System.Windows.Size)">
+            <summary>
+            Resize a wiring diagram item.
+            </summary>
+            <param name="visual"></param>
+            <param name="size"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ResizeInWiringDiagram(Demo3D.Visuals.Visual,System.Double,System.Double)">
+            <summary>
+            Resize a wiring diagram
+            </summary>
+            <param name="visual"></param>
+            <param name="width"></param>
+            <param name="height"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.AutoSizeInWiringDiagram(Demo3D.Visuals.Visual)">
+            <summary>
+            Compress a wiring diagram to a reasonable minimum size
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.AutoSizeHeightInWiringDiagram(Demo3D.Visuals.Visual)">
+            <summary>
+            Compress a wiring diagram height to a reasonable minimum size
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.AutoSizeWidthInWiringDiagram(Demo3D.Visuals.Visual)">
+            <summary>
+            Compress a wiring diagram width to a reasonable minimum size
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},Demo3D.Native.CustomPropertyValue{``0},System.Int32)">
+            <summary>
+            Create a binding between two properties in the Wiring Diagram.
+            These must be placed in the same layer for a connection to be possible.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="masterProperty">
+            The source property which the connection arrow starts from.
+            </param>
+            <param name="targetProperty">
+            The target property which the connection arrow ends in.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectInWiringDiagram``1(Demo3D.Native.CustomPropertyValue{``0},Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Create a binding between two properties in the Wiring Diagram.
+            These must be placed in the same layer for a connection to be possible.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="masterProperty">
+            The source property which the connection arrow starts from.
+            </param>
+            <param name="targetProperty">
+            The target property which the connection arrow ends in.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectInWiringDiagram``1(Demo3D.Visuals.BindableItem,Demo3D.Native.CustomPropertyValue{``0},System.Int32)">
+            <summary>
+            Create a binding between two properties in the Wiring Diagram.
+            These must be placed in the same layer for a connection to be possible.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="masterProperty">
+            The source property which the connection arrow starts from.
+            </param>
+            <param name="targetProperty">
+            The target property which the connection arrow ends in.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ConnectInWiringDiagram(Demo3D.Visuals.BindableItem,Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Create a binding between two properties in the Wiring Diagram.
+            These must be placed in the same layer for a connection to be possible.
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="masterProperty">
+            The source property which the connection arrow starts from.
+            </param>
+            <param name="targetProperty">
+            The target property which the connection arrow ends in.
+            </param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ClearRails(Demo3D.Visuals.Visual)">
+            <summary>
+            Remove the properties which are on the rails for this item.
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RemoveFromWiringDiagram(Demo3D.Visuals.Visual)">
+            <summary>
+            Remove the wiring diagram item for this visual.
+            This clears all external connections and removes it from the current layer.
+            Its internal wiring, IO points, and dimensions are preserved
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RemoveFromWiringDiagram(Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Remove the wiring diagram item for this property.
+            </summary>
+            <param name="property"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.RemoveFromWiringDiagram``1(Demo3D.Utilities.CustomProperty,System.Int32)">
+            <summary>
+            Remove the wiring diagram item for this property.
+            </summary>
+            <param name="property"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.ClearAllWiringInformation(Demo3D.Visuals.Visual)">
+            <summary>
+            Clear all wiring information
+            </summary>
+            <param name="visual"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.DisconnectIncomingInWiringDiagram(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Disconnect any incoming connections from this property.
+            </summary>
+            <param name="property"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.DisconnectIncomingInWiringDiagram``1(Demo3D.Utilities.CustomProperty)">
+            <summary>
+            Disconnect any incoming connections from this property.
+            </summary>
+            <param name="property"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.DisconnectAllWiringBindings(Demo3D.Visuals.Document)">
+            <summary>
+            Remove all Wiring Diagram connections between properties, for the whole model.
+            </summary>
+            <param name="document"></param>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IsInWiringDiagram(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns if the visual is currently placed inside the Wiring Diagram.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Demo3D.WiringDiagram.WiringActions.IsInWiringDiagram(Demo3D.Visuals.BindableItem)" -->
+        <member name="M:Demo3D.WiringDiagram.WiringActions.HasWiringInformation(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns if the visual has wiring diagram information already. It may not be placed in the wiring diagram.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.CreateDiagramInformationProperty(Demo3D.Visuals.Visual)">
+            <summary>
+            Adds the diagram information property to a visual. 
+            This won't place it in the wiring diagram.
+            The visual will show up in the "Visuals with Wiring" category
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringLayer(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the layer which the diagram item for this visual is on.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionX(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the X position of the diagram item for this visual
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionX(Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Returns the X position of the property item for this visual
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionX``1(Demo3D.Native.CustomPropertyValue{``0},System.Int32)">
+            <summary>
+            Returns the X position of the property item for this visual
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionY(Demo3D.Visuals.BindableItem,System.Int32)">
+            <summary>
+            Returns the X position of the property item for this visual
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionY``1(Demo3D.Native.CustomPropertyValue{``0},System.Int32)">
+            <summary>
+            Returns the X position of the property item for this visual
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringPositionY(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the Y position of the diagram item for this visual
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringHeight(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the height (vertical size) of the diagram item for this visual
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringWidth(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the width (horizontal size) of the diagram item for this visual
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringWidth(Demo3D.Visuals.BindableItem)">
+            <summary>
+            Returns the width (horizontal size) of the diagram item for this property
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.GetWiringWidth``1(Demo3D.Native.CustomPropertyValue{``0})">
+            <summary>
+            Returns the width (horizontal size) of the diagram item for this property
+            </summary>
+            <param name="property"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.AllWiringConnections(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns a list of all bindings involving this visual.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IncomingWiringConnections(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns a dictionary of all of the wiring connections for this visual.
+            The format is key = target binding, value = master/source binding.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.IncomingWiringIO(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns a list of all incoming connection points for this visual.
+            This corresponds to the properties which are on the left rail, or a mirrored and on the right rail.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.OutgoingWiringConnections(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns a dictionary of all of the wiring connections for this visual.
+            The format is key = target binding, value = master/source binding.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.OutgoingWiringIO(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns a list of all outgoing connection points for this visual.
+            This corresponds to the properties which are on the right rail, or a mirrored and on the left rail.
+            </summary>
+            <param name="visual"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.WiringActions.CompressPropertiesOnRails(Demo3D.Visuals.Visual,System.Double)">
+            <summary>
+            Compresses all the properties on the rails of a visual in the wiring diagram.
+            </summary>
+            <param name="visual"></param>
+            <param name="separation"></param>
+            The spacing between the properties on each of the rails
+        </member>
+        <member name="T:Demo3D.WiringDiagram.EPlanImport.TableImport">
+            <summary>
+            Interaction logic for TableImport.xaml 
+            </summary>
+            <summary>
+            TableImport
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.EPlanImport.TableImport.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.StorageItem.IsItemOnLeftRail(Demo3D.WiringDiagram.DiagramStorageItem)">
+            <summary>
+            Returns a value indicating whether a given <see cref="T:Demo3D.WiringDiagram.DiagramStorageItem"/> represents an item which is on the left rail. 
+            </summary>
+            <param name="item">A <see cref="T:Demo3D.WiringDiagram.DiagramStorageItem"/> representing the item to check.</param>
+            <returns>true if the given item is on the left rail; otherwise, false.</returns>
+        </member>
+        <member name="M:Demo3D.WiringDiagram.StorageItem.IsItemOnRightRail(Demo3D.WiringDiagram.DiagramStorageItem)">
+            <summary>
+            Returns a value indicating whether a given <see cref="T:Demo3D.WiringDiagram.DiagramStorageItem"/> represents an item which is on the right rail. 
+            </summary>
+            <param name="item">A <see cref="T:Demo3D.WiringDiagram.DiagramStorageItem"/> representing the item to check.</param>
+            <returns>true if the given item is on the right rail; otherwise, false.</returns>
+        </member>
+        <member name="T:Demo3D.WiringDiagram.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Demo3D.WiringDiagram.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Demo3D.WiringDiagram.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Demo3D.WiringDiagram.Properties.Resources.NullImage">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="F:Demo3D.WiringDiagram.PropertyItem.PropertyItemHeight">
+            <summary>
+            Constant for the fixed height of property items.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,16 @@
+{
+  "Key": {
+    "Key": "2696f739-4bff-4800-83c4-26c2cb655ba0",
+    "IsNull": false
+  },
+  "DefaultLicense": null,
+  "Aliases": [
+    {
+      "Name": "NativeObject",
+      "Script": "NativeObject",
+      "Key": "34ba961e-c3f8-4090-9b3a-8bd37a95a796"
+    }
+  ],
+  "Created": "2016-06-21T17:18:24.0426254Z",
+  "Modified": "2020-05-04T16:52:47.4500693Z"
+}

@@ -1,0 +1,25 @@
+{
+  "Key": {
+    "Key": "094d6e4c-1ecb-4412-b74b-20c61d57c03e",
+    "IsNull": false
+  },
+  "DefaultLicense": null,
+  "Aliases": [
+    {
+      "Name": "XamlAnimatedGif",
+      "Script": "XamlAnimatedGif",
+      "Key": "8b7e910a-2ffb-470e-8bee-b51bc3fee6a7"
+    }
+  ],
+  "NativeSourcePaths": [
+    "RobotFramework.csproj",
+    "RobotFramework.dll",
+    "RobotFramework.xml",
+    "doc",
+    "Images",
+    "Resources",
+    "RobotController"
+  ],
+  "Created": "2021-10-11T17:20:29.842483Z",
+  "Modified": "2023-08-04T05:17:33.9284836Z"
+}

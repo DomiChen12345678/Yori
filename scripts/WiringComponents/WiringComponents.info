@@ -1,0 +1,14 @@
+{
+  "Key": {
+    "Key": "e6845388-c185-4e5f-abbb-b8b4ccc11a27",
+    "IsNull": false
+  },
+  "DefaultLicense": null,
+  "NativeSourcePaths": [
+    "WiringComponents.csproj",
+    "WiringComponents.dll",
+    "WiringComponents.xml"
+  ],
+  "Created": "2020-04-20T17:34:19.2526233Z",
+  "Modified": "2023-04-28T19:08:05.5535134Z"
+}

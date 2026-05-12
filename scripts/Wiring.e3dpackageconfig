@@ -1,0 +1,5 @@
+{
+  "Name": "Emulate3D.WiringFramework",
+  "Version": "3.3.0",
+  "PlatformVersion": ">=17.0.5"
+}

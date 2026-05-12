@@ -1,0 +1,21 @@
+{
+  "Key": {
+    "Key": "97586966-fab3-4bdb-9cee-bc9cc31f421c",
+    "IsNull": false
+  },
+  "DefaultLicense": null,
+  "Aliases": [
+    {
+      "Name": "NativeObject",
+      "Script": "NativeObject",
+      "Key": "34ba961e-c3f8-4090-9b3a-8bd37a95a796"
+    },
+    {
+      "Name": "ComponentUtils",
+      "Script": "ComponentUtils",
+      "Key": "2696f739-4bff-4800-83c4-26c2cb655ba0"
+    }
+  ],
+  "Created": "2021-08-11T04:03:05.5191271Z",
+  "Modified": "2021-08-16T01:19:03.2315828Z"
+}

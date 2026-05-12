@@ -1,0 +1,598 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpKI>
+  <HelpKINode Title="acceleration field" Url="html/f51bd493-c8da-d168-32b6-35af1cc75f89.htm" />
+  <HelpKINode Title="Acceleration property">
+    <HelpKINode Title="AngularRobotMotorAspect.Acceleration Property " Url="html/43b6ed93-891f-e940-9411-050ecd3548d2.htm" />
+    <HelpKINode Title="LinearRobotMotorAspect.Acceleration Property " Url="html/3f4794b6-4c27-0fb4-2bd2-723a113734bf.htm" />
+    <HelpKINode Title="RobotMotorAspect.Acceleration Property " Url="html/339145e3-07c9-1902-14bd-05d9ceadabc6.htm" />
+  </HelpKINode>
+  <HelpKINode Title="accelerationBindableItem field" Url="html/b9f5afe2-52fd-64e8-b9d7-87f08545d50f.htm" />
+  <HelpKINode Title="AccelerationBindableItem property" Url="html/22106310-d478-4f74-6f1f-0fe91d344daf.htm" />
+  <HelpKINode Title="AccelerationUnits property" Url="html/42390676-c8cf-e392-d87a-87ccd8f4b13e.htm" />
+  <HelpKINode Title="AliasAdvanced property" Url="html/97b1f192-75b1-b3f0-a614-434b71acf2d7.htm" />
+  <HelpKINode Title="AliasSimple property" Url="html/98edbdd4-ca97-5e61-d110-1b7d94865305.htm" />
+  <HelpKINode Title="AngleUnits enumeration" Url="html/0931b312-58e6-41b6-f916-f7144f14bd5f.htm" />
+  <HelpKINode Title="AngularAccelerationUnits property" Url="html/1ee18107-ca0e-790c-abec-d2512f942c96.htm" />
+  <HelpKINode Title="AngularMotorSpeed field" Url="html/2e9bc619-383d-2568-b20d-b630f279af2d.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect class">
+    <HelpKINode Title="AngularRobotMotorAspect Class" Url="html/705e405e-c7f4-533f-a53d-1e1f8a2346f0.htm" />
+    <HelpKINode Title="constructor" Url="html/51d3366c-ab01-c77b-b61a-6486da80d395.htm" />
+    <HelpKINode Title="events" Url="html/683d1687-3039-9687-6da3-802da4889b54.htm" />
+    <HelpKINode Title="fields" Url="html/4804eb73-9ada-9859-07e3-1679e4626631.htm" />
+    <HelpKINode Title="methods" Url="html/3f0c5be8-f155-dd8e-ef14-8cbdd759eae3.htm" />
+    <HelpKINode Title="properties" Url="html/4b05a87f-b348-e4ac-2c43-ee4c567a0c5e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="AngularRobotMotorAspect.Acceleration property" Url="html/43b6ed93-891f-e940-9411-050ecd3548d2.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.AngularAccelerationUnits property" Url="html/1ee18107-ca0e-790c-abec-d2512f942c96.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.AngularRobotMotorAspect constructor" Url="html/51d3366c-ab01-c77b-b61a-6486da80d395.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.AngularSpeedUnits property" Url="html/a8a3f4b0-c7e8-bb56-7754-5472c9bb67ac.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.Deceleration property" Url="html/9831e73f-faff-9a07-4354-70ec4ad1de75.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.MaxSpeed property" Url="html/f3f7e07f-8684-86e0-9404-2c6045f3dfcd.htm" />
+  <HelpKINode Title="AngularRobotMotorAspect.Units property" Url="html/5570f569-94b9-1c58-53dc-f46d06c2c6ca.htm" />
+  <HelpKINode Title="AngularSpeedUnits property" Url="html/a8a3f4b0-c7e8-bb56-7754-5472c9bb67ac.htm" />
+  <HelpKINode Title="App field" Url="html/4643a533-dc70-8be7-fc4f-53c42ec954e7.htm" />
+  <HelpKINode Title="App property" Url="html/42ff1c8f-1c80-8cf9-1b12-b1c1994ecb56.htm" />
+  <HelpKINode Title="ApplyRotationIncrement method" Url="html/4d97878d-00f8-ce4b-61c6-18da4f0778e2.htm" />
+  <HelpKINode Title="ApplySolution method" Url="html/9b607622-a28f-fe90-da7a-cb4fd454f5b2.htm" />
+  <HelpKINode Title="ApplyTranslationIncrement method" Url="html/27584049-2cc2-faaf-43cd-67cec5346527.htm" />
+  <HelpKINode Title="Auto enumeration member" Url="html/08ddbacd-00c5-eb2e-92f5-3df0d974326c.htm" />
+  <HelpKINode Title="BindableItems property" Url="html/16745792-34cb-f100-f89c-16fd347a650c.htm" />
+  <HelpKINode Title="bindables field" Url="html/280c6afe-c4e6-b910-ba20-964670dc5a86.htm" />
+  <HelpKINode Title="Bindables property" Url="html/18563b93-07b9-3561-d15a-8461f7d2be9a.htm" />
+  <HelpKINode Title="Blending property" Url="html/5c39fe70-9f59-da2f-a43c-fa0ecbb784d0.htm" />
+  <HelpKINode Title="CacheInitialParameterModesAndPrepareForSolve method" Url="html/2fd0d1d4-6bb2-dc7d-0ac4-740923152301.htm" />
+  <HelpKINode Title="Color property" Url="html/bebe1148-7937-8221-3fa0-25cd5b8a01d2.htm" />
+  <HelpKINode Title="CompareTo method" Url="html/673601d6-9f2b-a451-9306-f87c92ff3d67.htm" />
+  <HelpKINode Title="ConnectorName property">
+    <HelpKINode Title="RobotTool.ConnectorName Property " Url="html/bf506291-e806-5adb-4e59-664c80d81879.htm" />
+    <HelpKINode Title="RobotToolPlate.ConnectorName Property " Url="html/ed5738a0-fa68-c70f-4a06-4b0e077c5661.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Cont enumeration member" Url="html/2865bfe0-9903-7551-5b5d-30ac08c4dc08.htm" />
+  <HelpKINode Title="Controller property">
+    <HelpKINode Title="IPathManager.Controller Property " Url="html/e9ff729a-64dc-8683-c1b8-eec0ed6f1fbc.htm" />
+    <HelpKINode Title="IRobotControllerPanel.Controller Property " Url="html/9da91ff8-daae-a528-b552-114ae5bd8a32.htm" />
+    <HelpKINode Title="IRobotSolver.Controller Property " Url="html/8a56a0fb-842d-1d97-440c-42d7b88e8869.htm" />
+    <HelpKINode Title="ITeachPendant.Controller Property " Url="html/d0c000f7-e751-ced0-24e5-deff610b5e7d.htm" />
+    <HelpKINode Title="ITeachpointManager.Controller Property " Url="html/0efda2c6-e369-a700-51d3-f6b921aa35b5.htm" />
+  </HelpKINode>
+  <HelpKINode Title="CreateBindings method" Url="html/8aa9f7aa-f554-f7c0-9861-c2716975a443.htm" />
+  <HelpKINode Title="Created property" Url="html/cbba3840-5f75-65ce-8831-7cfc9cdbbd6f.htm" />
+  <HelpKINode Title="CreateTeachpoint method" Url="html/49afd364-2769-dfce-cbf6-6228594871d3.htm" />
+  <HelpKINode Title="C_Add360 property" Url="html/bc2ca3ac-4504-2e3c-cfef-1b72d3f0a728.htm" />
+  <HelpKINode Title="C_Subtract360 property" Url="html/f57160ac-1016-91ae-b7b9-1530479104fe.htm" />
+  <HelpKINode Title="Debug field" Url="html/8362391c-0bd3-787d-de19-2afae0e817a7.htm" />
+  <HelpKINode Title="deceleration field" Url="html/3101d6d8-e7b5-79a7-674e-7e1bacac1b1b.htm" />
+  <HelpKINode Title="Deceleration property">
+    <HelpKINode Title="AngularRobotMotorAspect.Deceleration Property " Url="html/9831e73f-faff-9a07-4354-70ec4ad1de75.htm" />
+    <HelpKINode Title="LinearRobotMotorAspect.Deceleration Property " Url="html/c1720d8f-5ada-6876-2d6a-9b806bd0fc6d.htm" />
+    <HelpKINode Title="RobotMotorAspect.Deceleration Property " Url="html/ed37fd84-5656-0ad0-3a4f-3618f7b5a828.htm" />
+  </HelpKINode>
+  <HelpKINode Title="decelerationBindableItem field" Url="html/734d58cb-6e51-1b74-3633-c6de794f3aaa.htm" />
+  <HelpKINode Title="DecelerationBindableItem property" Url="html/f901f3dd-1dd7-4467-1a01-ab7b81a0e974.htm" />
+  <HelpKINode Title="Degrees enumeration member">
+    <HelpKINode Title="AngleUnits Enumeration" Url="html/0931b312-58e6-41b6-f916-f7144f14bd5f.htm" />
+    <HelpKINode Title="MotorAngleUnits Enumeration" Url="html/4e96ab16-b9b9-7b14-d14f-c100b57c0610.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Demo3D.RobotFramework namespace" Url="html/658bceb6-a681-35cb-7618-742e14650a13.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.AngleUnits enumeration" Url="html/0931b312-58e6-41b6-f916-f7144f14bd5f.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.AngularRobotMotorAspect class" Url="html/705e405e-c7f4-533f-a53d-1e1f8a2346f0.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.IMechanismManager interface" Url="html/9ab3b5be-e8c1-4293-fe89-6fcaa95eecf1.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.IRobotSolver interface" Url="html/6614fceb-7351-1025-d799-aa816a5357f5.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.IRobotTool interface" Url="html/95795a7d-cc84-afe4-59c6-350b60a6fbcf.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.LinearRobotMotorAspect class" Url="html/3bc88496-1919-c2b3-e684-e794aaa00a6c.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.MotorAngleUnits enumeration" Url="html/4e96ab16-b9b9-7b14-d14f-c100b57c0610.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.MotorDistanceUnits enumeration" Url="html/14ed4604-bf07-0e87-71e8-720192112cb9.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.MoveType enumeration" Url="html/2865bfe0-9903-7551-5b5d-30ac08c4dc08.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.OperationMode enumeration" Url="html/a5c09779-ed42-5469-c9bf-44569a9abb7c.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotController class" Url="html/4d06338f-3b76-0bf7-108c-95f9e5203207.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel namespace" Url="html/45ce8176-5b9d-b7b6-354b-499856e7e346.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.IJogControl interface" Url="html/f3cad45e-5021-deaa-bee4-3ff67f129280.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.IPathManager interface" Url="html/9d9f473c-cbda-f0d6-d69c-7554afc627c6.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.IRobotControllerPanel interface" Url="html/5166f680-9fd9-8419-9297-65bb454b4819.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.ISolutionSelector interface" Url="html/123ce962-f012-928c-9f5a-72554da70fa1.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.ITeachPendant interface" Url="html/ea6aedd4-8bb8-7f3c-c5cf-1aa11fd7f8c4.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager interface" Url="html/d3f31cec-fda1-c1d8-4dbf-62e33df2e5b3.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.NullableVisual class" Url="html/c246c3c0-8d39-5806-bc72-6bc66b86e3e5.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.RobotMoveInstruction class" Url="html/05232add-3193-066e-e7c6-7994cc9eae6b.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor class" Url="html/151b21a3-d4ec-4dae-091c-84def9c52046.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotControllerPanel.Teachpoint class" Url="html/6915e94f-6183-6c06-de62-6cf56c48139b.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotMotorAspect class" Url="html/895d33e3-2574-f788-66fa-a987c0b6da55.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotTool class" Url="html/b84215cb-b7a8-92dc-b96d-cdf1ed0453a7.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.RobotToolPlate class" Url="html/217d8c79-5f37-afb1-fe90-3009bc8f508a.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.SolutionSelectionMode enumeration" Url="html/08ddbacd-00c5-eb2e-92f5-3df0d974326c.htm" />
+  <HelpKINode Title="Demo3D.RobotFramework.TargetInfo class" Url="html/b0b205ef-46db-fb4c-9e34-f8e00a0d9f64.htm" />
+  <HelpKINode Title="Dispose method">
+    <HelpKINode Title="RobotController.Dispose Method " Url="html/b0ff250c-066b-0344-72f9-63295924dc9b.htm" />
+    <HelpKINode Title="Teachpoint.Dispose Method " Url="html/23b6fbc1-c80a-5d38-e90b-5c084cd05dfb.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Disposed event" Url="html/8ae524a7-c058-c869-b1c7-2f6179d71a01.htm" />
+  <HelpKINode Title="EmergencyStop field" Url="html/9fb6c537-d9cc-f10e-eeeb-538ae22fd5b5.htm" />
+  <HelpKINode Title="Emulation enumeration member" Url="html/a5c09779-ed42-5469-c9bf-44569a9abb7c.htm" />
+  <HelpKINode Title="Feet enumeration member" Url="html/14ed4604-bf07-0e87-71e8-720192112cb9.htm" />
+  <HelpKINode Title="ForwardKinematicJoints property" Url="html/8cdffca9-2882-f2be-23e5-b130ca43e9fc.htm" />
+  <HelpKINode Title="GetCurrentSolution method" Url="html/a31b4ce3-f3a0-1112-a020-05174dce1a37.htm" />
+  <HelpKINode Title="GetExhaustiveSolution method" Url="html/fcd2d418-cf74-f517-bc2a-a44e4df1a23c.htm" />
+  <HelpKINode Title="GrippedLoads field" Url="html/70567334-959d-12e5-4902-abad49d74d31.htm" />
+  <HelpKINode Title="HeaderIndex property" Url="html/0577ab63-2044-91e8-f325-f4b7e91a4602.htm" />
+  <HelpKINode Title="Id property" Url="html/7d6f945f-5d5e-2320-670c-e0012c66857d.htm" />
+  <HelpKINode Title="IgnoreProcedure property" Url="html/f05e0a3d-6b8a-500c-3c28-1ec5eb97ba92.htm" />
+  <HelpKINode Title="IJogControl interface">
+    <HelpKINode Title="IJogControl Interface" Url="html/f3cad45e-5021-deaa-bee4-3ff67f129280.htm" />
+    <HelpKINode Title="methods" Url="html/77c066cb-0a19-a9f1-e052-6d840575e084.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IJogControl.ApplyRotationIncrement method" Url="html/4d97878d-00f8-ce4b-61c6-18da4f0778e2.htm" />
+  <HelpKINode Title="IJogControl.ApplyTranslationIncrement method" Url="html/27584049-2cc2-faaf-43cd-67cec5346527.htm" />
+  <HelpKINode Title="IMechanismManager interface">
+    <HelpKINode Title="IMechanismManager Interface" Url="html/9ab3b5be-e8c1-4293-fe89-6fcaa95eecf1.htm" />
+    <HelpKINode Title="methods" Url="html/f8f12c00-2e8f-470f-91f9-1bc7497ed598.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IMechanismManager.ApplySolution method" Url="html/9b607622-a28f-fe90-da7a-cb4fd454f5b2.htm" />
+  <HelpKINode Title="IMechanismManager.CacheInitialParameterModesAndPrepareForSolve method" Url="html/2fd0d1d4-6bb2-dc7d-0ac4-740923152301.htm" />
+  <HelpKINode Title="IMechanismManager.PoseToSolution method" Url="html/7dce8c21-dbd0-c4f4-d4e7-4bad4bf24348.htm" />
+  <HelpKINode Title="IMechanismManager.RestoreInitialParameterModes method" Url="html/e9f5f5f1-6b51-401d-8a79-a5e370aa058d.htm" />
+  <HelpKINode Title="Initialized field" Url="html/7abfea2f-71a8-1667-96cd-e242c6ef08fc.htm" />
+  <HelpKINode Title="IPathManager interface">
+    <HelpKINode Title="IPathManager Interface" Url="html/9d9f473c-cbda-f0d6-d69c-7554afc627c6.htm" />
+    <HelpKINode Title="properties" Url="html/4456c2c4-312e-d7f1-5427-a5ba9ded9eb1.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IPathManager.Controller property" Url="html/e9ff729a-64dc-8683-c1b8-eec0ed6f1fbc.htm" />
+  <HelpKINode Title="IRobotControllerPanel interface">
+    <HelpKINode Title="IRobotControllerPanel Interface" Url="html/5166f680-9fd9-8419-9297-65bb454b4819.htm" />
+    <HelpKINode Title="properties" Url="html/9d1352dc-c58c-4056-0ef3-c34afc601cc7.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IRobotControllerPanel.Controller property" Url="html/9da91ff8-daae-a528-b552-114ae5bd8a32.htm" />
+  <HelpKINode Title="IRobotControllerPanel.TeachPendant property" Url="html/1a3ff8b9-e33f-fd0f-7bb9-c6282c974563.htm" />
+  <HelpKINode Title="IRobotSolver interface">
+    <HelpKINode Title="IRobotSolver Interface" Url="html/6614fceb-7351-1025-d799-aa816a5357f5.htm" />
+    <HelpKINode Title="methods" Url="html/fb7c293e-0c8b-9b7b-e0f0-9b236943a523.htm" />
+    <HelpKINode Title="properties" Url="html/14d2314b-f989-7d1b-eeeb-4d577ad5e79e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IRobotSolver.Controller property" Url="html/8a56a0fb-842d-1d97-440c-42d7b88e8869.htm" />
+  <HelpKINode Title="IRobotSolver.GetCurrentSolution method" Url="html/a31b4ce3-f3a0-1112-a020-05174dce1a37.htm" />
+  <HelpKINode Title="IRobotSolver.GetExhaustiveSolution method" Url="html/fcd2d418-cf74-f517-bc2a-a44e4df1a23c.htm" />
+  <HelpKINode Title="IRobotTool interface">
+    <HelpKINode Title="IRobotTool Interface" Url="html/95795a7d-cc84-afe4-59c6-350b60a6fbcf.htm" />
+    <HelpKINode Title="properties" Url="html/6cc1bb8b-e61a-95b7-16e5-767619cdf21f.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IRobotTool.IsActivated property" Url="html/1f2eebb3-5b61-0c1e-86a1-ed946502347a.htm" />
+  <HelpKINode Title="IRobotTool.TCP property" Url="html/1e44b218-0cca-2078-e772-9c03acde4391.htm" />
+  <HelpKINode Title="IsActivated property">
+    <HelpKINode Title="IRobotTool.IsActivated Property " Url="html/1f2eebb3-5b61-0c1e-86a1-ed946502347a.htm" />
+    <HelpKINode Title="RobotTool.IsActivated Property " Url="html/334003dd-5e39-3290-afd9-86bad1125c47.htm" />
+  </HelpKINode>
+  <HelpKINode Title="IsGripped field" Url="html/8fdf33d5-2978-3c96-4848-d05e0bc6ef08.htm" />
+  <HelpKINode Title="IsNull field" Url="html/f4e4b744-05e3-005c-b9c6-1949c5c2052d.htm" />
+  <HelpKINode Title="ISolutionSelector interface" Url="html/123ce962-f012-928c-9f5a-72554da70fa1.htm" />
+  <HelpKINode Title="ITeachPendant interface">
+    <HelpKINode Title="ITeachPendant Interface" Url="html/ea6aedd4-8bb8-7f3c-c5cf-1aa11fd7f8c4.htm" />
+    <HelpKINode Title="properties" Url="html/6c741a99-3fb1-4bc8-b42d-dbc73e6b1f40.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ITeachPendant.Controller property" Url="html/d0c000f7-e751-ced0-24e5-deff610b5e7d.htm" />
+  <HelpKINode Title="ITeachPendant.JogControl property" Url="html/c929248b-a5e8-6982-c46e-3db60b1704b4.htm" />
+  <HelpKINode Title="ITeachPendant.TeachpointManager property" Url="html/dd7b0c82-2306-2d37-6b86-fc98e17277a4.htm" />
+  <HelpKINode Title="ITeachpointManager interface">
+    <HelpKINode Title="ITeachpointManager Interface" Url="html/d3f31cec-fda1-c1d8-4dbf-62e33df2e5b3.htm" />
+    <HelpKINode Title="methods" Url="html/085c2167-8efb-0054-f247-7745f8df8547.htm" />
+    <HelpKINode Title="properties" Url="html/a785060c-8a7f-0c09-8696-14a23ef60620.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ITeachpointManager.Controller property" Url="html/0efda2c6-e369-a700-51d3-f6b921aa35b5.htm" />
+  <HelpKINode Title="ITeachpointManager.CreateTeachpoint method" Url="html/49afd364-2769-dfce-cbf6-6228594871d3.htm" />
+  <HelpKINode Title="ITeachpointManager.PathManager property" Url="html/747ffd23-a541-2574-60a6-73cfc04cf0a5.htm" />
+  <HelpKINode Title="ITeachpointManager.Rescan method" Url="html/803bbfe5-1d5b-a382-d816-f046f78e4c89.htm" />
+  <HelpKINode Title="ITeachpointManager.Teachpoints property" Url="html/c7130b69-12c5-fa3a-17d3-3b5884a11f3e.htm" />
+  <HelpKINode Title="JogControl property" Url="html/c929248b-a5e8-6982-c46e-3db60b1704b4.htm" />
+  <HelpKINode Title="Lin enumeration member" Url="html/2865bfe0-9903-7551-5b5d-30ac08c4dc08.htm" />
+  <HelpKINode Title="LinearMotorSpeed field" Url="html/0a0e3954-d5d3-dffd-a3f5-6b1d3ccbe794.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect class">
+    <HelpKINode Title="LinearRobotMotorAspect Class" Url="html/3bc88496-1919-c2b3-e684-e794aaa00a6c.htm" />
+    <HelpKINode Title="constructor" Url="html/8bdf948f-91d9-7b0e-bf82-0d43a9d73700.htm" />
+    <HelpKINode Title="events" Url="html/f56f657b-b8f2-5562-2d19-2c6c04f032a3.htm" />
+    <HelpKINode Title="fields" Url="html/532fb48a-78c1-26c4-2059-463d40f5a161.htm" />
+    <HelpKINode Title="methods" Url="html/e8a5ec46-5ef5-2a75-faa4-0e9038d6b69e.htm" />
+    <HelpKINode Title="properties" Url="html/3fef2c0f-70f2-6697-2092-8a853a270638.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LinearRobotMotorAspect.Acceleration property" Url="html/3f4794b6-4c27-0fb4-2bd2-723a113734bf.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.AccelerationUnits property" Url="html/42390676-c8cf-e392-d87a-87ccd8f4b13e.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.Deceleration property" Url="html/c1720d8f-5ada-6876-2d6a-9b806bd0fc6d.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.LinearRobotMotorAspect constructor" Url="html/8bdf948f-91d9-7b0e-bf82-0d43a9d73700.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.MaxSpeed property" Url="html/1d584237-3043-7d99-f2b5-c4628f808164.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.SpeedUnits property" Url="html/db624a5b-1b0c-0525-6f4f-c672bf3debd5.htm" />
+  <HelpKINode Title="LinearRobotMotorAspect.Units property" Url="html/e793f295-29d8-7f2e-a05c-32e6a8388ef8.htm" />
+  <HelpKINode Title="Manual enumeration member" Url="html/08ddbacd-00c5-eb2e-92f5-3df0d974326c.htm" />
+  <HelpKINode Title="maxSpeed field" Url="html/2da60457-2df6-3502-fc97-82dcda243756.htm" />
+  <HelpKINode Title="MaxSpeed property">
+    <HelpKINode Title="AngularRobotMotorAspect.MaxSpeed Property " Url="html/f3f7e07f-8684-86e0-9404-2c6045f3dfcd.htm" />
+    <HelpKINode Title="LinearRobotMotorAspect.MaxSpeed Property " Url="html/1d584237-3043-7d99-f2b5-c4628f808164.htm" />
+    <HelpKINode Title="RobotMotorAspect.MaxSpeed Property " Url="html/9977ac2f-f063-cc38-9ee8-975f7b0c116b.htm" />
+  </HelpKINode>
+  <HelpKINode Title="maxSpeedBindableItem field" Url="html/73de888d-4059-1024-f35b-14f532943b23.htm" />
+  <HelpKINode Title="MaxSpeedBindableItem property" Url="html/80da919b-0589-274e-6c4c-f19cdf51cd88.htm" />
+  <HelpKINode Title="Mechanism property" Url="html/f09429d5-55ef-56f1-47a1-53c02d89b8ad.htm" />
+  <HelpKINode Title="MechanismManager property" Url="html/e6287783-ac41-e696-a501-6e54edb3b92d.htm" />
+  <HelpKINode Title="Meters enumeration member" Url="html/14ed4604-bf07-0e87-71e8-720192112cb9.htm" />
+  <HelpKINode Title="ModelResetting field" Url="html/a3db76a9-10d6-e758-3e0d-bf2ac576b4d9.htm" />
+  <HelpKINode Title="ModelRunning field" Url="html/b619e1ec-a1c6-679b-6a67-a0be25316da8.htm" />
+  <HelpKINode Title="ModelStarting field" Url="html/6460d628-673e-72d0-b793-13e665010f0e.htm" />
+  <HelpKINode Title="ModelStopped field" Url="html/3ad40ed9-edc0-9817-ac0f-53ee45d240be.htm" />
+  <HelpKINode Title="MotorAngleUnits enumeration" Url="html/4e96ab16-b9b9-7b14-d14f-c100b57c0610.htm" />
+  <HelpKINode Title="MotorDistanceUnits enumeration" Url="html/14ed4604-bf07-0e87-71e8-720192112cb9.htm" />
+  <HelpKINode Title="MoveType enumeration" Url="html/2865bfe0-9903-7551-5b5d-30ac08c4dc08.htm" />
+  <HelpKINode Title="MoveType property" Url="html/fc031b7d-5b34-d994-7ef6-74c5b14619db.htm" />
+  <HelpKINode Title="Name property">
+    <HelpKINode Title="NullableVisual.Name Property " Url="html/6bcf6078-19c9-5e89-d671-460154550def.htm" />
+    <HelpKINode Title="Teachpoint.Name Property " Url="html/e8db55e3-6f63-c02d-61b1-e5d6bdb8880f.htm" />
+  </HelpKINode>
+  <HelpKINode Title="NotifyPropertyChanged method" Url="html/f82114da-f484-43aa-f2b1-cee4a02d0e37.htm" />
+  <HelpKINode Title="NullableVisual class">
+    <HelpKINode Title="NullableVisual Class" Url="html/c246c3c0-8d39-5806-bc72-6bc66b86e3e5.htm" />
+    <HelpKINode Title="constructor" Url="html/245dc693-f22d-10a0-c1c0-4d2d39c53e4c.htm" />
+    <HelpKINode Title="fields" Url="html/13cfe3af-cfcf-c2ee-01c2-9d22607d56ec.htm" />
+    <HelpKINode Title="methods" Url="html/ba702f85-ba18-300e-09ab-79f04b453152.htm" />
+    <HelpKINode Title="properties" Url="html/a7a54bd8-6c3e-1bca-b7e0-0ef56a473fa8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="NullableVisual.IsNull field" Url="html/f4e4b744-05e3-005c-b9c6-1949c5c2052d.htm" />
+  <HelpKINode Title="NullableVisual.Name property" Url="html/6bcf6078-19c9-5e89-d671-460154550def.htm" />
+  <HelpKINode Title="NullableVisual.NullableVisual constructor" Url="html/245dc693-f22d-10a0-c1c0-4d2d39c53e4c.htm" />
+  <HelpKINode Title="NullableVisual.NullString field" Url="html/00f944dc-2235-7d37-fe3b-935139b1598e.htm" />
+  <HelpKINode Title="NullableVisual.Visual field" Url="html/d74609b2-736e-59ed-2ce0-bb752dd32fcc.htm" />
+  <HelpKINode Title="NullString field" Url="html/00f944dc-2235-7d37-fe3b-935139b1598e.htm" />
+  <HelpKINode Title="OnAccelerationBindableItemChanged method" Url="html/58b039b8-1a4c-fd61-91e1-78114b24b54e.htm" />
+  <HelpKINode Title="OnAssigned method" Url="html/7af750e1-dc41-ed12-cc6b-415dbde5771f.htm" />
+  <HelpKINode Title="OnDecelerationBindableItemChanged method" Url="html/f2c7f1da-31e4-ccb9-fab0-323345149fed.htm" />
+  <HelpKINode Title="OnDisabled method" Url="html/c523ef44-f732-bd35-24c8-abcfdd798801.htm" />
+  <HelpKINode Title="OnDisposed method" Url="html/9406cb18-f9f8-56b6-5604-f4191b8c9564.htm" />
+  <HelpKINode Title="OnEnabled method" Url="html/a477b809-43f0-d952-6d0f-2b5f5e41cee2.htm" />
+  <HelpKINode Title="OnIsActivatedUpdated method" Url="html/2c1b72d3-09b4-7660-bbe9-00f5de7150ab.htm" />
+  <HelpKINode Title="OnMaxSpeedBindableItemChanged method" Url="html/f3350710-eb22-284c-53ca-6dc1882c92c8.htm" />
+  <HelpKINode Title="OperationMode enumeration" Url="html/a5c09779-ed42-5469-c9bf-44569a9abb7c.htm" />
+  <HelpKINode Title="ParentRobot field" Url="html/d4b812ca-4480-2ba3-d96f-a7bd95825074.htm" />
+  <HelpKINode Title="PathIndex property" Url="html/98d132a1-6c6e-cc46-35f0-537d25716ec9.htm" />
+  <HelpKINode Title="PathManager property" Url="html/747ffd23-a541-2574-60a6-73cfc04cf0a5.htm" />
+  <HelpKINode Title="PoseToSolution method" Url="html/7dce8c21-dbd0-c4f4-d4e7-4bad4bf24348.htm" />
+  <HelpKINode Title="ProcedureName property" Url="html/6fed6422-2862-04bf-4c3b-9a650618e9e4.htm" />
+  <HelpKINode Title="ProcedureVisual property" Url="html/5e0be51c-f098-1e2c-dea3-b0b1549670cc.htm" />
+  <HelpKINode Title="PropertyChanged event" Url="html/acda11ab-778e-3f73-e56a-0b1e845052b4.htm" />
+  <HelpKINode Title="Ptp enumeration member" Url="html/2865bfe0-9903-7551-5b5d-30ac08c4dc08.htm" />
+  <HelpKINode Title="Q_AboveLoadPosition method" Url="html/f5196b74-210c-1d39-7174-f9cd51676f67.htm" />
+  <HelpKINode Title="Q_ActivateTool method" Url="html/0595c43c-28e8-ccf8-a296-034ccbd42032.htm" />
+  <HelpKINode Title="Q_AnimateJoints method" Url="html/00dca85b-d2ea-3aab-80b4-47faca1d338a.htm" />
+  <HelpKINode Title="Q_AnimateJointsAtSpeed method" Url="html/9d93a278-2484-a008-a62e-3672bd159f5d.htm" />
+  <HelpKINode Title="Q_AnimateJointsOverTime method" Url="html/3ce4be8c-187b-ed9c-966e-dc472d9372d6.htm" />
+  <HelpKINode Title="Q_AnimateJointsToCache method" Url="html/693aec56-1406-921a-39cb-7346a80fd344.htm" />
+  <HelpKINode Title="Q_AnimateJointsToCacheAtSpeed method" Url="html/9c11bd9a-70e7-e01c-f956-0156f53b5c9a.htm" />
+  <HelpKINode Title="Q_AnimateJointsToCacheOverTime method" Url="html/7551dfa8-4681-602c-a582-6f061b42fb4c.htm" />
+  <HelpKINode Title="Q_AnimateJointsToCacheOverTimeAtSpeed method" Url="html/4a65592a-0bb0-2732-87fc-3b970b27bbc5.htm" />
+  <HelpKINode Title="Q_Cont method" Url="html/461e8632-f948-0630-5b85-d0f3488cf98e.htm" />
+  <HelpKINode Title="Q_DeactivateTool method" Url="html/b831f656-fb8a-ed80-7cc0-54dacb0a87cc.htm" />
+  <HelpKINode Title="Q_Dropoff method" Url="html/944a3dae-e4d0-b779-5898-7a6d793a21f3.htm" />
+  <HelpKINode Title="Q_DynamicTeachpoint method" Url="html/00586fa3-9c79-21ea-9bfc-9ef2a238a98a.htm" />
+  <HelpKINode Title="Q_DynamicTeachpoints method" Url="html/86dc0941-af7a-8d7a-efce-4fd45846d3d8.htm" />
+  <HelpKINode Title="Q_GetCurrentJointValues method" Url="html/b16e311f-1c16-dee3-3b7c-8059f2d48cba.htm" />
+  <HelpKINode Title="Q_InterceptPointAsVisual method" Url="html/adadf6bb-39e0-fbd5-eed5-9bed805b7847.htm" />
+  <HelpKINode Title="Q_InterceptPointAsVisualConveyor method" Url="html/b20d83d3-ed15-f0b9-56ca-fea68d6a65c9.htm" />
+  <HelpKINode Title="Q_Lin method" Url="html/b84d7f42-d368-5409-5cc2-ac94c20ca27d.htm" />
+  <HelpKINode Title="Q_Load method" Url="html/599e2a63-220c-0ca6-4793-240800c66042.htm" />
+  <HelpKINode Title="Q_MoveCarrigeToTarget method" Url="html/3b1e5db6-3db3-b4eb-05a2-5747b37b3923.htm" />
+  <HelpKINode Title="Q_MoveCont method" Url="html/470c3bcf-7610-60e3-3c8e-9707de184c6b.htm" />
+  <HelpKINode Title="Q_MoveContAtSpeed method" Url="html/ba131f25-96cd-ad0e-4d04-d7c034e073f3.htm" />
+  <HelpKINode Title="Q_MoveContOverTime method" Url="html/a6bc1411-8077-a932-85eb-ee48e156047c.htm" />
+  <HelpKINode Title="Q_MoveIntercept method" Url="html/d50ee99d-7543-9ebe-7240-f36c0781f196.htm" />
+  <HelpKINode Title="Q_MoveInterceptConveyor method" Url="html/55edda02-de7e-aa6b-3aeb-b70a9d2500b0.htm" />
+  <HelpKINode Title="Q_MoveLin method" Url="html/2b46076c-2858-0b14-a036-d913e3e7ec4d.htm" />
+  <HelpKINode Title="Q_MoveLinAtSpeed method" Url="html/3a336cd3-1ce5-fcab-f4da-945036adfd34.htm" />
+  <HelpKINode Title="Q_MoveLinOverTime method" Url="html/56b1215d-2403-e518-d86a-721413637e64.htm" />
+  <HelpKINode Title="Q_MoveNurbs method" Url="html/50bd0fe0-9b1d-c9d4-a6ce-b757f4057bee.htm" />
+  <HelpKINode Title="Q_MoveNurbsAtSpeed method" Url="html/aa080502-a982-ad7e-da0c-1869aeedc754.htm" />
+  <HelpKINode Title="Q_MoveNurbsOverTime method" Url="html/165bf47c-a502-7c9b-ed15-61f5c0293d5a.htm" />
+  <HelpKINode Title="Q_MovePath method" Url="html/79246a1f-831b-1e38-8a8e-0f7f8317aae2.htm" />
+  <HelpKINode Title="Q_MovePTP method" Url="html/ef092055-98c5-d867-7626-f1e4f926baa9.htm" />
+  <HelpKINode Title="Q_MovePTPAtSpeed method" Url="html/c9fdb78f-15c5-3be1-2b31-42ff6a2e8ffa.htm" />
+  <HelpKINode Title="Q_MovePTPOverTime method" Url="html/e6686a14-80fb-5293-e743-98a3ceff77e4.htm" />
+  <HelpKINode Title="Q_OnLoadPosition method" Url="html/752fc1a3-82d7-6cf6-5ce6-59980e6124aa.htm" />
+  <HelpKINode Title="Q_Pickup method" Url="html/32da0901-3225-494d-5fe0-d84c0350415f.htm" />
+  <HelpKINode Title="Q_PTP method" Url="html/5f2189cd-efff-64ca-5efc-4ab00151e240.htm" />
+  <HelpKINode Title="Q_PTPPercent method" Url="html/5c74404c-f75f-e38e-22b3-4e4292271608.htm" />
+  <HelpKINode Title="Q_RunProcedure method" Url="html/f59b683d-c909-5a55-a3e2-95920a2d6173.htm" />
+  <HelpKINode Title="Q_SetAngularMotorSpeed method" Url="html/812d0271-089c-2af0-c77f-1360ac3128b9.htm" />
+  <HelpKINode Title="Q_SetLinearMotorSpeed method" Url="html/d6a3cdf2-b66a-25b4-5ac3-7f5da11b0ab4.htm" />
+  <HelpKINode Title="Q_SetRobotMoveSpeed method" Url="html/50f6fbda-aa44-125c-fe1c-c3ea06ca0715.htm" />
+  <HelpKINode Title="Q_TargetList method" Url="html/644a71bc-9dae-97d2-58f9-452da91ccb0c.htm" />
+  <HelpKINode Title="Q_TargetRx method" Url="html/38c31909-a732-27f1-6272-2eb6e9c4c065.htm" />
+  <HelpKINode Title="Q_TargetTx method" Url="html/45a948ea-ee53-b9c8-00d3-2d38b65ed9fc.htm" />
+  <HelpKINode Title="Q_TeachPoint method" Url="html/6ceeca84-b9c9-3ceb-261c-68b138ffb7a2.htm" />
+  <HelpKINode Title="Q_TeachPoints method" Url="html/c472e630-8451-36eb-88e5-4f0413e4c138.htm" />
+  <HelpKINode Title="Q_TimeToCompleteCurrentMove method" Url="html/44e4f079-1b39-5ecf-f2c2-7411a0596c95.htm" />
+  <HelpKINode Title="Radians enumeration member" Url="html/0931b312-58e6-41b6-f916-f7144f14bd5f.htm" />
+  <HelpKINode Title="Radius property" Url="html/1b32728f-48fa-39d3-d140-f57e0c04b131.htm" />
+  <HelpKINode Title="RemoveBindings method" Url="html/31888272-ac46-23eb-dbdc-1eded4c5ae2a.htm" />
+  <HelpKINode Title="Rescan method" Url="html/803bbfe5-1d5b-a382-d816-f046f78e4c89.htm" />
+  <HelpKINode Title="RestoreInitialParameterModes method" Url="html/e9f5f5f1-6b51-401d-8a79-a5e370aa058d.htm" />
+  <HelpKINode Title="Revolutions enumeration member" Url="html/4e96ab16-b9b9-7b14-d14f-c100b57c0610.htm" />
+  <HelpKINode Title="Robot field" Url="html/6181a37e-03c6-e3dc-2572-44366dea7736.htm" />
+  <HelpKINode Title="RobotController class">
+    <HelpKINode Title="RobotController Class" Url="html/4d06338f-3b76-0bf7-108c-95f9e5203207.htm" />
+    <HelpKINode Title="constructor" Url="html/3dafd784-2a15-ba88-f7b0-533a7c8b1071.htm" />
+    <HelpKINode Title="fields" Url="html/f75a7c0b-2d4e-a682-cc38-dbaf4108b86c.htm" />
+    <HelpKINode Title="methods" Url="html/134e5d0e-6b2d-a1b2-7c55-bc7077de15ca.htm" />
+    <HelpKINode Title="properties" Url="html/53545661-39af-77f0-e71f-73c7947027ee.htm" />
+  </HelpKINode>
+  <HelpKINode Title="RobotController.AngularMotorSpeed field" Url="html/2e9bc619-383d-2568-b20d-b630f279af2d.htm" />
+  <HelpKINode Title="RobotController.App field" Url="html/4643a533-dc70-8be7-fc4f-53c42ec954e7.htm" />
+  <HelpKINode Title="RobotController.Dispose method" Url="html/b0ff250c-066b-0344-72f9-63295924dc9b.htm" />
+  <HelpKINode Title="RobotController.EmergencyStop field" Url="html/9fb6c537-d9cc-f10e-eeeb-538ae22fd5b5.htm" />
+  <HelpKINode Title="RobotController.ForwardKinematicJoints property" Url="html/8cdffca9-2882-f2be-23e5-b130ca43e9fc.htm" />
+  <HelpKINode Title="RobotController.LinearMotorSpeed field" Url="html/0a0e3954-d5d3-dffd-a3f5-6b1d3ccbe794.htm" />
+  <HelpKINode Title="RobotController.Mechanism property" Url="html/f09429d5-55ef-56f1-47a1-53c02d89b8ad.htm" />
+  <HelpKINode Title="RobotController.MechanismManager property" Url="html/e6287783-ac41-e696-a501-6e54edb3b92d.htm" />
+  <HelpKINode Title="RobotController.ModelResetting field" Url="html/a3db76a9-10d6-e758-3e0d-bf2ac576b4d9.htm" />
+  <HelpKINode Title="RobotController.ModelRunning field" Url="html/b619e1ec-a1c6-679b-6a67-a0be25316da8.htm" />
+  <HelpKINode Title="RobotController.ModelStarting field" Url="html/6460d628-673e-72d0-b793-13e665010f0e.htm" />
+  <HelpKINode Title="RobotController.ModelStopped field" Url="html/3ad40ed9-edc0-9817-ac0f-53ee45d240be.htm" />
+  <HelpKINode Title="RobotController.Q_AboveLoadPosition method" Url="html/f5196b74-210c-1d39-7174-f9cd51676f67.htm" />
+  <HelpKINode Title="RobotController.Q_ActivateTool method" Url="html/0595c43c-28e8-ccf8-a296-034ccbd42032.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJoints method" Url="html/00dca85b-d2ea-3aab-80b4-47faca1d338a.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsAtSpeed method" Url="html/9d93a278-2484-a008-a62e-3672bd159f5d.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsOverTime method" Url="html/3ce4be8c-187b-ed9c-966e-dc472d9372d6.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsToCache method" Url="html/693aec56-1406-921a-39cb-7346a80fd344.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsToCacheAtSpeed method" Url="html/9c11bd9a-70e7-e01c-f956-0156f53b5c9a.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsToCacheOverTime method" Url="html/7551dfa8-4681-602c-a582-6f061b42fb4c.htm" />
+  <HelpKINode Title="RobotController.Q_AnimateJointsToCacheOverTimeAtSpeed method" Url="html/4a65592a-0bb0-2732-87fc-3b970b27bbc5.htm" />
+  <HelpKINode Title="RobotController.Q_Cont method" Url="html/461e8632-f948-0630-5b85-d0f3488cf98e.htm" />
+  <HelpKINode Title="RobotController.Q_DeactivateTool method" Url="html/b831f656-fb8a-ed80-7cc0-54dacb0a87cc.htm" />
+  <HelpKINode Title="RobotController.Q_Dropoff method" Url="html/944a3dae-e4d0-b779-5898-7a6d793a21f3.htm" />
+  <HelpKINode Title="RobotController.Q_DynamicTeachpoint method" Url="html/00586fa3-9c79-21ea-9bfc-9ef2a238a98a.htm" />
+  <HelpKINode Title="RobotController.Q_DynamicTeachpoints method" Url="html/86dc0941-af7a-8d7a-efce-4fd45846d3d8.htm" />
+  <HelpKINode Title="RobotController.Q_GetCurrentJointValues method" Url="html/b16e311f-1c16-dee3-3b7c-8059f2d48cba.htm" />
+  <HelpKINode Title="RobotController.Q_InterceptPointAsVisual method" Url="html/adadf6bb-39e0-fbd5-eed5-9bed805b7847.htm" />
+  <HelpKINode Title="RobotController.Q_InterceptPointAsVisualConveyor method" Url="html/b20d83d3-ed15-f0b9-56ca-fea68d6a65c9.htm" />
+  <HelpKINode Title="RobotController.Q_Lin method" Url="html/b84d7f42-d368-5409-5cc2-ac94c20ca27d.htm" />
+  <HelpKINode Title="RobotController.Q_Load method" Url="html/599e2a63-220c-0ca6-4793-240800c66042.htm" />
+  <HelpKINode Title="RobotController.Q_MoveCarrigeToTarget method" Url="html/3b1e5db6-3db3-b4eb-05a2-5747b37b3923.htm" />
+  <HelpKINode Title="RobotController.Q_MoveCont method" Url="html/470c3bcf-7610-60e3-3c8e-9707de184c6b.htm" />
+  <HelpKINode Title="RobotController.Q_MoveContAtSpeed method" Url="html/ba131f25-96cd-ad0e-4d04-d7c034e073f3.htm" />
+  <HelpKINode Title="RobotController.Q_MoveContOverTime method" Url="html/a6bc1411-8077-a932-85eb-ee48e156047c.htm" />
+  <HelpKINode Title="RobotController.Q_MoveIntercept method" Url="html/d50ee99d-7543-9ebe-7240-f36c0781f196.htm" />
+  <HelpKINode Title="RobotController.Q_MoveInterceptConveyor method" Url="html/55edda02-de7e-aa6b-3aeb-b70a9d2500b0.htm" />
+  <HelpKINode Title="RobotController.Q_MoveLin method" Url="html/2b46076c-2858-0b14-a036-d913e3e7ec4d.htm" />
+  <HelpKINode Title="RobotController.Q_MoveLinAtSpeed method" Url="html/3a336cd3-1ce5-fcab-f4da-945036adfd34.htm" />
+  <HelpKINode Title="RobotController.Q_MoveLinOverTime method" Url="html/56b1215d-2403-e518-d86a-721413637e64.htm" />
+  <HelpKINode Title="RobotController.Q_MoveNurbs method" Url="html/50bd0fe0-9b1d-c9d4-a6ce-b757f4057bee.htm" />
+  <HelpKINode Title="RobotController.Q_MoveNurbsAtSpeed method" Url="html/aa080502-a982-ad7e-da0c-1869aeedc754.htm" />
+  <HelpKINode Title="RobotController.Q_MoveNurbsOverTime method" Url="html/165bf47c-a502-7c9b-ed15-61f5c0293d5a.htm" />
+  <HelpKINode Title="RobotController.Q_MovePath method" Url="html/79246a1f-831b-1e38-8a8e-0f7f8317aae2.htm" />
+  <HelpKINode Title="RobotController.Q_MovePTP method" Url="html/ef092055-98c5-d867-7626-f1e4f926baa9.htm" />
+  <HelpKINode Title="RobotController.Q_MovePTPAtSpeed method" Url="html/c9fdb78f-15c5-3be1-2b31-42ff6a2e8ffa.htm" />
+  <HelpKINode Title="RobotController.Q_MovePTPOverTime method" Url="html/e6686a14-80fb-5293-e743-98a3ceff77e4.htm" />
+  <HelpKINode Title="RobotController.Q_OnLoadPosition method" Url="html/752fc1a3-82d7-6cf6-5ce6-59980e6124aa.htm" />
+  <HelpKINode Title="RobotController.Q_Pickup method" Url="html/32da0901-3225-494d-5fe0-d84c0350415f.htm" />
+  <HelpKINode Title="RobotController.Q_PTP method" Url="html/5f2189cd-efff-64ca-5efc-4ab00151e240.htm" />
+  <HelpKINode Title="RobotController.Q_PTPPercent method" Url="html/5c74404c-f75f-e38e-22b3-4e4292271608.htm" />
+  <HelpKINode Title="RobotController.Q_RunProcedure method" Url="html/f59b683d-c909-5a55-a3e2-95920a2d6173.htm" />
+  <HelpKINode Title="RobotController.Q_SetAngularMotorSpeed method" Url="html/812d0271-089c-2af0-c77f-1360ac3128b9.htm" />
+  <HelpKINode Title="RobotController.Q_SetLinearMotorSpeed method" Url="html/d6a3cdf2-b66a-25b4-5ac3-7f5da11b0ab4.htm" />
+  <HelpKINode Title="RobotController.Q_SetRobotMoveSpeed method" Url="html/50f6fbda-aa44-125c-fe1c-c3ea06ca0715.htm" />
+  <HelpKINode Title="RobotController.Q_TargetList method" Url="html/644a71bc-9dae-97d2-58f9-452da91ccb0c.htm" />
+  <HelpKINode Title="RobotController.Q_TargetRx method" Url="html/38c31909-a732-27f1-6272-2eb6e9c4c065.htm" />
+  <HelpKINode Title="RobotController.Q_TargetTx method" Url="html/45a948ea-ee53-b9c8-00d3-2d38b65ed9fc.htm" />
+  <HelpKINode Title="RobotController.Q_TeachPoint method" Url="html/6ceeca84-b9c9-3ceb-261c-68b138ffb7a2.htm" />
+  <HelpKINode Title="RobotController.Q_TeachPoints method" Url="html/c472e630-8451-36eb-88e5-4f0413e4c138.htm" />
+  <HelpKINode Title="RobotController.Q_TimeToCompleteCurrentMove method" Url="html/44e4f079-1b39-5ecf-f2c2-7411a0596c95.htm" />
+  <HelpKINode Title="RobotController.Robot field" Url="html/6181a37e-03c6-e3dc-2572-44366dea7736.htm" />
+  <HelpKINode Title="RobotController.RobotController constructor" Url="html/3dafd784-2a15-ba88-f7b0-533a7c8b1071.htm" />
+  <HelpKINode Title="RobotController.RobotControllerPanel property" Url="html/bc6c6c3c-6384-445f-9c4a-73e3415ba805.htm" />
+  <HelpKINode Title="RobotController.RobotJoints property" Url="html/73ac7eaf-6517-7866-97da-eac84b61e0da.htm" />
+  <HelpKINode Title="RobotController.RobotMotors property" Url="html/ceb04107-90ce-c532-e2ce-d097ed20583a.htm" />
+  <HelpKINode Title="RobotController.RobotMoveSpeed field" Url="html/ef6b369b-d5ed-8f1c-b310-12861041004d.htm" />
+  <HelpKINode Title="RobotController.RobotSolver property" Url="html/a2c30d0d-4956-79b1-ab12-7ccd3731b528.htm" />
+  <HelpKINode Title="RobotController.ScanRobot method" Url="html/576606bd-4de5-e600-1671-eacc2051bde2.htm" />
+  <HelpKINode Title="RobotController.ShowGui method" Url="html/90c4a5a6-f0c1-d1ba-fcbf-7eebdbf69f91.htm" />
+  <HelpKINode Title="RobotController.SolutionSelection field" Url="html/260e30eb-3746-1aca-4f0c-0ac8fcc7c1f0.htm" />
+  <HelpKINode Title="RobotController.TCP property" Url="html/12234b36-c866-e82c-202d-602b24fb58d2.htm" />
+  <HelpKINode Title="RobotController.TeachpointMaterial field" Url="html/fd002836-9fc2-36f7-ee43-aab216e5e607.htm" />
+  <HelpKINode Title="RobotController.TeachpointRadius field" Url="html/9a2f7c19-f319-1959-39ba-cf8bf301181c.htm" />
+  <HelpKINode Title="RobotController.Tool field" Url="html/562239de-a17f-a7fe-5894-fca2dd1b1ce9.htm" />
+  <HelpKINode Title="RobotController.Visual field" Url="html/6cbd895d-dac6-be42-c443-bc135ad2dc69.htm" />
+  <HelpKINode Title="RobotControllerPanel property" Url="html/bc6c6c3c-6384-445f-9c4a-73e3415ba805.htm" />
+  <HelpKINode Title="RobotJoints property" Url="html/73ac7eaf-6517-7866-97da-eac84b61e0da.htm" />
+  <HelpKINode Title="RobotMotorAspect class">
+    <HelpKINode Title="RobotMotorAspect Class" Url="html/895d33e3-2574-f788-66fa-a987c0b6da55.htm" />
+    <HelpKINode Title="constructor" Url="html/77e6eec4-4d60-91e6-9753-92173dde5602.htm" />
+    <HelpKINode Title="events" Url="html/474db413-4e9b-5349-a54a-8aa7b73c2fbb.htm" />
+    <HelpKINode Title="fields" Url="html/d91192af-21bb-fcf4-3668-922a9f7d8c48.htm" />
+    <HelpKINode Title="methods" Url="html/bb862789-0fd4-7307-3292-c40cd49f7622.htm" />
+    <HelpKINode Title="properties" Url="html/38045f42-47c5-ff7d-f01d-c0718729712e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="RobotMotorAspect.acceleration field" Url="html/f51bd493-c8da-d168-32b6-35af1cc75f89.htm" />
+  <HelpKINode Title="RobotMotorAspect.Acceleration property" Url="html/339145e3-07c9-1902-14bd-05d9ceadabc6.htm" />
+  <HelpKINode Title="RobotMotorAspect.accelerationBindableItem field" Url="html/b9f5afe2-52fd-64e8-b9d7-87f08545d50f.htm" />
+  <HelpKINode Title="RobotMotorAspect.AccelerationBindableItem property" Url="html/22106310-d478-4f74-6f1f-0fe91d344daf.htm" />
+  <HelpKINode Title="RobotMotorAspect.BindableItems property" Url="html/16745792-34cb-f100-f89c-16fd347a650c.htm" />
+  <HelpKINode Title="RobotMotorAspect.bindables field" Url="html/280c6afe-c4e6-b910-ba20-964670dc5a86.htm" />
+  <HelpKINode Title="RobotMotorAspect.Bindables property" Url="html/18563b93-07b9-3561-d15a-8461f7d2be9a.htm" />
+  <HelpKINode Title="RobotMotorAspect.CreateBindings method" Url="html/8aa9f7aa-f554-f7c0-9861-c2716975a443.htm" />
+  <HelpKINode Title="RobotMotorAspect.deceleration field" Url="html/3101d6d8-e7b5-79a7-674e-7e1bacac1b1b.htm" />
+  <HelpKINode Title="RobotMotorAspect.Deceleration property" Url="html/ed37fd84-5656-0ad0-3a4f-3618f7b5a828.htm" />
+  <HelpKINode Title="RobotMotorAspect.decelerationBindableItem field" Url="html/734d58cb-6e51-1b74-3633-c6de794f3aaa.htm" />
+  <HelpKINode Title="RobotMotorAspect.DecelerationBindableItem property" Url="html/f901f3dd-1dd7-4467-1a01-ab7b81a0e974.htm" />
+  <HelpKINode Title="RobotMotorAspect.maxSpeed field" Url="html/2da60457-2df6-3502-fc97-82dcda243756.htm" />
+  <HelpKINode Title="RobotMotorAspect.MaxSpeed property" Url="html/9977ac2f-f063-cc38-9ee8-975f7b0c116b.htm" />
+  <HelpKINode Title="RobotMotorAspect.maxSpeedBindableItem field" Url="html/73de888d-4059-1024-f35b-14f532943b23.htm" />
+  <HelpKINode Title="RobotMotorAspect.MaxSpeedBindableItem property" Url="html/80da919b-0589-274e-6c4c-f19cdf51cd88.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnAccelerationBindableItemChanged method" Url="html/58b039b8-1a4c-fd61-91e1-78114b24b54e.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnAssigned method" Url="html/7af750e1-dc41-ed12-cc6b-415dbde5771f.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnDecelerationBindableItemChanged method" Url="html/f2c7f1da-31e4-ccb9-fab0-323345149fed.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnDisabled method" Url="html/c523ef44-f732-bd35-24c8-abcfdd798801.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnEnabled method" Url="html/a477b809-43f0-d952-6d0f-2b5f5e41cee2.htm" />
+  <HelpKINode Title="RobotMotorAspect.OnMaxSpeedBindableItemChanged method" Url="html/f3350710-eb22-284c-53ca-6dc1882c92c8.htm" />
+  <HelpKINode Title="RobotMotorAspect.RemoveBindings method" Url="html/31888272-ac46-23eb-dbdc-1eded4c5ae2a.htm" />
+  <HelpKINode Title="RobotMotorAspect.RobotMotorAspect constructor" Url="html/77e6eec4-4d60-91e6-9753-92173dde5602.htm" />
+  <HelpKINode Title="RobotMotorAspect.SetAcceleration method" Url="html/50821d02-7bc6-e046-5fb2-f7bee9ae8953.htm" />
+  <HelpKINode Title="RobotMotorAspect.SetDeceleration method" Url="html/d8be0723-a75a-9bd6-1efa-217f98bc4bab.htm" />
+  <HelpKINode Title="RobotMotorAspect.SetMaxSpeed method" Url="html/3e06a246-0d0f-a3bb-2783-a0014998ce20.htm" />
+  <HelpKINode Title="RobotMotorAspect.UpdateBindings method" Url="html/d83f20a8-a6b2-6d34-c38c-24cf68914382.htm" />
+  <HelpKINode Title="RobotMotors property" Url="html/ceb04107-90ce-c532-e2ce-d097ed20583a.htm" />
+  <HelpKINode Title="RobotMoveInstruction class">
+    <HelpKINode Title="RobotMoveInstruction Class" Url="html/05232add-3193-066e-e7c6-7994cc9eae6b.htm" />
+    <HelpKINode Title="constructor" Url="html/de36dc35-c895-d531-cc13-e492302a59bc.htm" />
+    <HelpKINode Title="events" Url="html/166c4de9-a2a4-9b68-9bf2-f61324188cad.htm" />
+    <HelpKINode Title="fields" Url="html/50ce3648-782a-9d1a-084a-49f07276eaa5.htm" />
+    <HelpKINode Title="methods" Url="html/36ca745b-7157-f7db-f201-18582527f46c.htm" />
+    <HelpKINode Title="properties" Url="html/7f7904bf-92ef-7004-cf72-0a02ba7f7c84.htm" />
+  </HelpKINode>
+  <HelpKINode Title="RobotMoveInstruction.Blending property" Url="html/5c39fe70-9f59-da2f-a43c-fa0ecbb784d0.htm" />
+  <HelpKINode Title="RobotMoveInstruction.IgnoreProcedure property" Url="html/f05e0a3d-6b8a-500c-3c28-1ec5eb97ba92.htm" />
+  <HelpKINode Title="RobotMoveInstruction.MoveType property" Url="html/fc031b7d-5b34-d994-7ef6-74c5b14619db.htm" />
+  <HelpKINode Title="RobotMoveInstruction.PathIndex property" Url="html/98d132a1-6c6e-cc46-35f0-537d25716ec9.htm" />
+  <HelpKINode Title="RobotMoveInstruction.ProcedureName property" Url="html/6fed6422-2862-04bf-4c3b-9a650618e9e4.htm" />
+  <HelpKINode Title="RobotMoveInstruction.ProcedureVisual property" Url="html/5e0be51c-f098-1e2c-dea3-b0b1549670cc.htm" />
+  <HelpKINode Title="RobotMoveInstruction.RobotMoveInstruction constructor" Url="html/de36dc35-c895-d531-cc13-e492302a59bc.htm" />
+  <HelpKINode Title="RobotMoveInstruction.Teachpoint property" Url="html/ad01ed66-a9f7-7632-7c73-a35a38f06daa.htm" />
+  <HelpKINode Title="RobotMoveInstruction.Visual field" Url="html/29f90538-943d-49a0-616c-b9df5ec54291.htm" />
+  <HelpKINode Title="RobotMoveInstruction._Blending field" Url="html/f6208775-eabe-7c28-3769-1b8d6cd1b5f8.htm" />
+  <HelpKINode Title="RobotMoveInstruction._MoveType field" Url="html/b2b46071-dec5-1efc-c318-e409ee556f87.htm" />
+  <HelpKINode Title="RobotMoveInstruction._PathIndex field" Url="html/450b41cc-a2e0-8854-d63f-906d4dc18354.htm" />
+  <HelpKINode Title="RobotMoveInstruction._ProcedureName field" Url="html/756df882-d53e-8a65-cf19-5d3ef0d9f055.htm" />
+  <HelpKINode Title="RobotMoveInstruction._ProcedureVisual field" Url="html/239b0367-c037-32dd-f80a-dc2a2261fbca.htm" />
+  <HelpKINode Title="RobotMoveInstruction._Teachpoint field" Url="html/dc02978e-8f35-6815-9c17-f40bc5eb24c9.htm" />
+  <HelpKINode Title="RobotMoveSpeed field" Url="html/ef6b369b-d5ed-8f1c-b310-12861041004d.htm" />
+  <HelpKINode Title="RobotSolver property" Url="html/a2c30d0d-4956-79b1-ab12-7ccd3731b528.htm" />
+  <HelpKINode Title="RobotTool class">
+    <HelpKINode Title="RobotTool Class" Url="html/b84215cb-b7a8-92dc-b96d-cdf1ed0453a7.htm" />
+    <HelpKINode Title="constructor" Url="html/3f571042-dc43-46b0-c79e-d034d37e8f90.htm" />
+    <HelpKINode Title="fields" Url="html/8164af69-e6a1-cbbf-56c3-ff0ce1cbd9fd.htm" />
+    <HelpKINode Title="methods" Url="html/3329a8f8-26bd-945b-2b32-a68dae6b954f.htm" />
+    <HelpKINode Title="properties" Url="html/89327145-c41a-55a3-c5f8-b4d6136b709a.htm" />
+  </HelpKINode>
+  <HelpKINode Title="RobotTool.ConnectorName property" Url="html/bf506291-e806-5adb-4e59-664c80d81879.htm" />
+  <HelpKINode Title="RobotTool.Debug field" Url="html/8362391c-0bd3-787d-de19-2afae0e817a7.htm" />
+  <HelpKINode Title="RobotTool.GrippedLoads field" Url="html/70567334-959d-12e5-4902-abad49d74d31.htm" />
+  <HelpKINode Title="RobotTool.Initialized field" Url="html/7abfea2f-71a8-1667-96cd-e242c6ef08fc.htm" />
+  <HelpKINode Title="RobotTool.IsActivated property" Url="html/334003dd-5e39-3290-afd9-86bad1125c47.htm" />
+  <HelpKINode Title="RobotTool.IsGripped field" Url="html/8fdf33d5-2978-3c96-4848-d05e0bc6ef08.htm" />
+  <HelpKINode Title="RobotTool.OnIsActivatedUpdated method" Url="html/2c1b72d3-09b4-7660-bbe9-00f5de7150ab.htm" />
+  <HelpKINode Title="RobotTool.RobotTool constructor" Url="html/3f571042-dc43-46b0-c79e-d034d37e8f90.htm" />
+  <HelpKINode Title="RobotTool.TCP property" Url="html/cb18da5e-65f8-98e4-2c18-c7e6ffa69a07.htm" />
+  <HelpKINode Title="RobotToolPlate class">
+    <HelpKINode Title="RobotToolPlate Class" Url="html/217d8c79-5f37-afb1-fe90-3009bc8f508a.htm" />
+    <HelpKINode Title="constructor" Url="html/5a089742-d5c0-48b7-0901-d4fc8f7b1d9c.htm" />
+    <HelpKINode Title="methods" Url="html/9a6b6a2b-30be-4111-a7a9-7c824cf9b1e5.htm" />
+    <HelpKINode Title="properties" Url="html/0315ad37-6401-1bc5-1f81-73755e815acd.htm" />
+  </HelpKINode>
+  <HelpKINode Title="RobotToolPlate.ConnectorName property" Url="html/ed5738a0-fa68-c70f-4a06-4b0e077c5661.htm" />
+  <HelpKINode Title="RobotToolPlate.RobotToolPlate constructor" Url="html/5a089742-d5c0-48b7-0901-d4fc8f7b1d9c.htm" />
+  <HelpKINode Title="ScanRobot method" Url="html/576606bd-4de5-e600-1671-eacc2051bde2.htm" />
+  <HelpKINode Title="SetAcceleration method" Url="html/50821d02-7bc6-e046-5fb2-f7bee9ae8953.htm" />
+  <HelpKINode Title="SetDeceleration method" Url="html/d8be0723-a75a-9bd6-1efa-217f98bc4bab.htm" />
+  <HelpKINode Title="SetMaxSpeed method" Url="html/3e06a246-0d0f-a3bb-2783-a0014998ce20.htm" />
+  <HelpKINode Title="ShowGui method" Url="html/90c4a5a6-f0c1-d1ba-fcbf-7eebdbf69f91.htm" />
+  <HelpKINode Title="Simulation enumeration member" Url="html/a5c09779-ed42-5469-c9bf-44569a9abb7c.htm" />
+  <HelpKINode Title="Solution property">
+    <HelpKINode Title="SolutionDescriptor.Solution Property " Url="html/342ca9f4-7f8f-25cb-267c-0c38bd0e9313.htm" />
+    <HelpKINode Title="Teachpoint.Solution Property " Url="html/7eb61665-20f5-6922-b692-e2d543a6837a.htm" />
+  </HelpKINode>
+  <HelpKINode Title="SolutionAsString property" Url="html/f1c5b2a3-c1b5-951b-16f3-79016630c1d3.htm" />
+  <HelpKINode Title="SolutionDescriptor class">
+    <HelpKINode Title="SolutionDescriptor Class" Url="html/151b21a3-d4ec-4dae-091c-84def9c52046.htm" />
+    <HelpKINode Title="constructor" Url="html/f24682df-4b0f-4e3e-1019-485e0cab910d.htm" />
+    <HelpKINode Title="events" Url="html/0f8a032b-eae6-53d1-ab3a-d9e6fff94e5f.htm" />
+    <HelpKINode Title="methods" Url="html/999b03bd-3347-f57a-b144-8c9c4445dee7.htm" />
+    <HelpKINode Title="properties" Url="html/419ce449-ad50-014e-e5ce-e15e7aa55387.htm" />
+  </HelpKINode>
+  <HelpKINode Title="SolutionDescriptor.AliasAdvanced property" Url="html/97b1f192-75b1-b3f0-a614-434b71acf2d7.htm" />
+  <HelpKINode Title="SolutionDescriptor.AliasSimple property" Url="html/98edbdd4-ca97-5e61-d110-1b7d94865305.htm" />
+  <HelpKINode Title="SolutionDescriptor.C_Add360 property" Url="html/bc2ca3ac-4504-2e3c-cfef-1b72d3f0a728.htm" />
+  <HelpKINode Title="SolutionDescriptor.C_Subtract360 property" Url="html/f57160ac-1016-91ae-b7b9-1530479104fe.htm" />
+  <HelpKINode Title="SolutionDescriptor.Solution property" Url="html/342ca9f4-7f8f-25cb-267c-0c38bd0e9313.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionAsString property" Url="html/f1c5b2a3-c1b5-951b-16f3-79016630c1d3.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionDescriptor constructor" Url="html/f24682df-4b0f-4e3e-1019-485e0cab910d.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionLite property" Url="html/f06b7583-c618-09b3-050f-ebb4741c8f42.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionLiteOriginal property" Url="html/46b77d2a-6ad7-e79e-364d-99a38457f73c.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionLiteSorted property" Url="html/10dc2ba1-a6bf-cfdc-b5e5-70b38bc06e06.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionLiteToSolution method" Url="html/2a1942a0-b97f-a831-bfa1-788f4463fa14.htm" />
+  <HelpKINode Title="SolutionDescriptor.SolutionToSolutionLite method" Url="html/78a076f7-75af-8f13-5511-d0b7c1a17e1c.htm" />
+  <HelpKINode Title="SolutionDescriptor.ViewModel property" Url="html/e383c15b-2afe-9c2b-cf03-5ced38387334.htm" />
+  <HelpKINode Title="SolutionLite property" Url="html/f06b7583-c618-09b3-050f-ebb4741c8f42.htm" />
+  <HelpKINode Title="SolutionLiteOriginal property" Url="html/46b77d2a-6ad7-e79e-364d-99a38457f73c.htm" />
+  <HelpKINode Title="SolutionLiteSorted property" Url="html/10dc2ba1-a6bf-cfdc-b5e5-70b38bc06e06.htm" />
+  <HelpKINode Title="SolutionLiteToSolution method" Url="html/2a1942a0-b97f-a831-bfa1-788f4463fa14.htm" />
+  <HelpKINode Title="SolutionSelection field" Url="html/260e30eb-3746-1aca-4f0c-0ac8fcc7c1f0.htm" />
+  <HelpKINode Title="SolutionSelectionMode enumeration" Url="html/08ddbacd-00c5-eb2e-92f5-3df0d974326c.htm" />
+  <HelpKINode Title="SolutionToSolutionLite method" Url="html/78a076f7-75af-8f13-5511-d0b7c1a17e1c.htm" />
+  <HelpKINode Title="SpeedUnits property" Url="html/db624a5b-1b0c-0525-6f4f-c672bf3debd5.htm" />
+  <HelpKINode Title="targetAsVisual field" Url="html/1f57a948-29ea-b204-6bf8-14068bd30943.htm" />
+  <HelpKINode Title="TargetInfo class">
+    <HelpKINode Title="TargetInfo Class" Url="html/b0b205ef-46db-fb4c-9e34-f8e00a0d9f64.htm" />
+    <HelpKINode Title="constructor" Url="html/8bf97c2d-b98a-622d-9c6f-a238f506b666.htm" />
+    <HelpKINode Title="fields" Url="html/b8f22ed0-9315-94cd-f8da-58b971dae69f.htm" />
+    <HelpKINode Title="methods" Url="html/dbc8c5e7-5116-db5f-90dc-c03a5134e042.htm" />
+  </HelpKINode>
+  <HelpKINode Title="TargetInfo.targetAsVisual field" Url="html/1f57a948-29ea-b204-6bf8-14068bd30943.htm" />
+  <HelpKINode Title="TargetInfo.TargetInfo constructor" Url="html/8bf97c2d-b98a-622d-9c6f-a238f506b666.htm" />
+  <HelpKINode Title="TargetInfo.targetLocation field" Url="html/2ae8e14d-8b36-7515-ba9a-caba91fbe30a.htm" />
+  <HelpKINode Title="TargetInfo.targetMatrix field" Url="html/2f36d66b-799c-3355-928a-3c7d9f4edf5b.htm" />
+  <HelpKINode Title="TargetInfo.targetRotation field" Url="html/19878898-aa57-b6b3-de3b-0d5f305a46ac.htm" />
+  <HelpKINode Title="TargetInfo.tcp field" Url="html/c73563a5-6a23-6bf0-829e-a2e712e167e4.htm" />
+  <HelpKINode Title="targetLocation field" Url="html/2ae8e14d-8b36-7515-ba9a-caba91fbe30a.htm" />
+  <HelpKINode Title="targetMatrix field" Url="html/2f36d66b-799c-3355-928a-3c7d9f4edf5b.htm" />
+  <HelpKINode Title="targetRotation field" Url="html/19878898-aa57-b6b3-de3b-0d5f305a46ac.htm" />
+  <HelpKINode Title="tcp field" Url="html/c73563a5-6a23-6bf0-829e-a2e712e167e4.htm" />
+  <HelpKINode Title="TCP property">
+    <HelpKINode Title="IRobotTool.TCP Property " Url="html/1e44b218-0cca-2078-e772-9c03acde4391.htm" />
+    <HelpKINode Title="RobotController.TCP Property " Url="html/12234b36-c866-e82c-202d-602b24fb58d2.htm" />
+    <HelpKINode Title="RobotTool.TCP Property " Url="html/cb18da5e-65f8-98e4-2c18-c7e6ffa69a07.htm" />
+  </HelpKINode>
+  <HelpKINode Title="TeachPendant property" Url="html/1a3ff8b9-e33f-fd0f-7bb9-c6282c974563.htm" />
+  <HelpKINode Title="Teachpoint class">
+    <HelpKINode Title="Teachpoint Class" Url="html/6915e94f-6183-6c06-de62-6cf56c48139b.htm" />
+    <HelpKINode Title="constructor" Url="html/39574c6f-4361-bf43-1d7f-bde3cbc693b4.htm" />
+    <HelpKINode Title="events" Url="html/aed23fe1-41b5-f922-ef5f-89ec4af9b7af.htm" />
+    <HelpKINode Title="fields" Url="html/7c31b4a7-73c5-e4f3-2ba1-888c1eee9f1e.htm" />
+    <HelpKINode Title="methods" Url="html/7cf5f0f7-bef9-4c8a-5ca8-6296d887257d.htm" />
+    <HelpKINode Title="properties" Url="html/9a96273d-78dd-989a-6462-8816b1373206.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Teachpoint property" Url="html/ad01ed66-a9f7-7632-7c73-a35a38f06daa.htm" />
+  <HelpKINode Title="Teachpoint.App property" Url="html/42ff1c8f-1c80-8cf9-1b12-b1c1994ecb56.htm" />
+  <HelpKINode Title="Teachpoint.Color property" Url="html/bebe1148-7937-8221-3fa0-25cd5b8a01d2.htm" />
+  <HelpKINode Title="Teachpoint.CompareTo method" Url="html/673601d6-9f2b-a451-9306-f87c92ff3d67.htm" />
+  <HelpKINode Title="Teachpoint.Created property" Url="html/cbba3840-5f75-65ce-8831-7cfc9cdbbd6f.htm" />
+  <HelpKINode Title="Teachpoint.Dispose method" Url="html/23b6fbc1-c80a-5d38-e90b-5c084cd05dfb.htm" />
+  <HelpKINode Title="Teachpoint.Disposed event" Url="html/8ae524a7-c058-c869-b1c7-2f6179d71a01.htm" />
+  <HelpKINode Title="Teachpoint.HeaderIndex property" Url="html/0577ab63-2044-91e8-f325-f4b7e91a4602.htm" />
+  <HelpKINode Title="Teachpoint.Id property" Url="html/7d6f945f-5d5e-2320-670c-e0012c66857d.htm" />
+  <HelpKINode Title="Teachpoint.Name property" Url="html/e8db55e3-6f63-c02d-61b1-e5d6bdb8880f.htm" />
+  <HelpKINode Title="Teachpoint.NotifyPropertyChanged method" Url="html/f82114da-f484-43aa-f2b1-cee4a02d0e37.htm" />
+  <HelpKINode Title="Teachpoint.OnDisposed method" Url="html/9406cb18-f9f8-56b6-5604-f4191b8c9564.htm" />
+  <HelpKINode Title="Teachpoint.ParentRobot field" Url="html/d4b812ca-4480-2ba3-d96f-a7bd95825074.htm" />
+  <HelpKINode Title="Teachpoint.PropertyChanged event" Url="html/acda11ab-778e-3f73-e56a-0b1e845052b4.htm" />
+  <HelpKINode Title="Teachpoint.Radius property" Url="html/1b32728f-48fa-39d3-d140-f57e0c04b131.htm" />
+  <HelpKINode Title="Teachpoint.Solution property" Url="html/7eb61665-20f5-6922-b692-e2d543a6837a.htm" />
+  <HelpKINode Title="Teachpoint.Teachpoint constructor" Url="html/39574c6f-4361-bf43-1d7f-bde3cbc693b4.htm" />
+  <HelpKINode Title="Teachpoint.ToString method" Url="html/c08f607d-d173-a209-dcc0-97251bd1ef63.htm" />
+  <HelpKINode Title="Teachpoint.Visual property" Url="html/8498c7db-6265-513d-b6d0-acf3894b9ef5.htm" />
+  <HelpKINode Title="Teachpoint._Solution field" Url="html/00d85541-0a1d-0a54-7cc8-67148d92498b.htm" />
+  <HelpKINode Title="TeachpointManager property" Url="html/dd7b0c82-2306-2d37-6b86-fc98e17277a4.htm" />
+  <HelpKINode Title="TeachpointMaterial field" Url="html/fd002836-9fc2-36f7-ee43-aab216e5e607.htm" />
+  <HelpKINode Title="TeachpointRadius field" Url="html/9a2f7c19-f319-1959-39ba-cf8bf301181c.htm" />
+  <HelpKINode Title="Teachpoints property" Url="html/c7130b69-12c5-fa3a-17d3-3b5884a11f3e.htm" />
+  <HelpKINode Title="Tool field" Url="html/562239de-a17f-a7fe-5894-fca2dd1b1ce9.htm" />
+  <HelpKINode Title="ToString method" Url="html/c08f607d-d173-a209-dcc0-97251bd1ef63.htm" />
+  <HelpKINode Title="Units property">
+    <HelpKINode Title="AngularRobotMotorAspect.Units Property " Url="html/5570f569-94b9-1c58-53dc-f46d06c2c6ca.htm" />
+    <HelpKINode Title="LinearRobotMotorAspect.Units Property " Url="html/e793f295-29d8-7f2e-a05c-32e6a8388ef8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="UpdateBindings method" Url="html/d83f20a8-a6b2-6d34-c38c-24cf68914382.htm" />
+  <HelpKINode Title="ViewModel property" Url="html/e383c15b-2afe-9c2b-cf03-5ced38387334.htm" />
+  <HelpKINode Title="Visual field">
+    <HelpKINode Title="NullableVisual.Visual Field" Url="html/d74609b2-736e-59ed-2ce0-bb752dd32fcc.htm" />
+    <HelpKINode Title="RobotController.Visual Field" Url="html/6cbd895d-dac6-be42-c443-bc135ad2dc69.htm" />
+    <HelpKINode Title="RobotMoveInstruction.Visual Field" Url="html/29f90538-943d-49a0-616c-b9df5ec54291.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Visual property" Url="html/8498c7db-6265-513d-b6d0-acf3894b9ef5.htm" />
+  <HelpKINode Title="_Blending field" Url="html/f6208775-eabe-7c28-3769-1b8d6cd1b5f8.htm" />
+  <HelpKINode Title="_MoveType field" Url="html/b2b46071-dec5-1efc-c318-e409ee556f87.htm" />
+  <HelpKINode Title="_PathIndex field" Url="html/450b41cc-a2e0-8854-d63f-906d4dc18354.htm" />
+  <HelpKINode Title="_ProcedureName field" Url="html/756df882-d53e-8a65-cf19-5d3ef0d9f055.htm" />
+  <HelpKINode Title="_ProcedureVisual field" Url="html/239b0367-c037-32dd-f80a-dc2a2261fbca.htm" />
+  <HelpKINode Title="_Solution field" Url="html/00d85541-0a1d-0a54-7cc8-67148d92498b.htm" />
+  <HelpKINode Title="_Teachpoint field" Url="html/dc02978e-8f35-6815-9c17-f40bc5eb24c9.htm" />
+</HelpKI>

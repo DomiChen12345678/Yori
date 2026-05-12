@@ -1,0 +1,1974 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RobotFramework</name>
+    </assembly>
+    <members>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioJointAddress">
+            <summary>
+            An address for a tag server using the <see cref="T:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointAddress.GetAddress">
+            <summary>
+            Returns the protocol address according to the current setting of the editor properties.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointAddress.SetAddress(Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Extracts protocol address properties from the ProtocolAddress given.
+            </summary>
+            <param name="address">The current address.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointAddress.NextProperty">
+            <summary>
+            Returns the next property that needs to be edited to complete the address.
+            </summary>
+            <returns>The name of the property, or null.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol">
+            <summary>
+            RobotStudio joint protocol. This protocol is used by a tag server responsible for handling RobotStudio joint signals.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.ProtocolName">
+            <summary>
+            Protocol name as seen in registry.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.#ctor">
+            <para>
+            The name passed in to the <see cref="T:Demo3D.Net.Protocol"/> constructor will become the 'scheme' part of the protocol address URL.
+            </para>
+            <para>
+            The services that this protocol supports.
+            </para>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.NewInstance(Demo3D.Net.ProtocolHead,Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Creates a new instance of the protocol.
+            </summary>
+            <param name="head">A required parameter of the <see cref="T:Demo3D.Net.ProtocolInstance"/> constructor.</param>
+            <param name="protocolAddress">The address of the new connection.</param>
+            <returns>A new instance of the protocol.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection">
+            <summary>
+            An instance of one connection to RobotStudio, using the <see cref="T:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol"/>.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.InternalRunning">
+            <summary>
+            Returns true if the connection has been established.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.InternalOpenAsync(System.Boolean,Demo3D.Net.Flags)">
+            <summary>
+            Connects to the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="flags">The flags used to open the connection.</param>
+            <returns>Nothing.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.InternalClose">
+            <summary>
+            Disconnects from the server.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#AddressType">
+            <summary>
+            Returns the .Net type of the addresses expected by this protocol.
+            The type must implement <see cref="T:Demo3D.PLC.Comms.IAddress"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#GetTagAsync(System.Boolean,Demo3D.PLC.Comms.IAddress)">
+            <summary>
+            Returns an object for accessing a tag in the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="address">The address of the tag (the symbol).</param>
+            <returns>A <see cref="T:Demo3D.PLC.Comms.Tag.DirectTag"/> object for accessing the tag.</returns>
+            <remarks>
+            The type of <paramref name="address"/> will be the type returned by
+            <see cref="P:Demo3D.PLC.Comms.Tag.IDirectTagAccessService.AddressType"/> above.
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalReadV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored read request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>Returns null to revert to sequential IO.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalWriteV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored write request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>Returns null to revert to sequential IO.</returns>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioJointProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#INotifyDirectTagAccessService#CanSubscribe">
+            <summary>
+            Returns true if data changes can be subscribed to.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerAddress">
+            <summary>
+            An address for a tag server using the <see cref="T:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerAddress.GetAddress">
+            <summary>
+            Returns the protocol address according to the current setting of the editor properties.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerAddress.SetAddress(Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Extracts protocol address properties from the ProtocolAddress given.
+            </summary>
+            <param name="address">The current address.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerAddress.NextProperty">
+            <summary>
+            Returns the next property that needs to be edited to complete the address.
+            </summary>
+            <returns>The name of the property, or null.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol">
+            <summary>
+            RobotStudio controller protocol. This protocol is used by a tag server responsible for handling RobotStudio controller signals.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.ProtocolName">
+            <summary>
+            Protocol name as seen in registry.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.#ctor">
+            <para>
+            The name passed in to the <see cref="T:Demo3D.Net.Protocol"/> constructor will become the 'scheme' part of the protocol address URL.
+            </para>
+            <para>
+            The services that this protocol supports.
+            </para>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.Register">
+            <summary>
+            Registers the protocol. You should call this method once from your code at start-up.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.NewInstance(Demo3D.Net.ProtocolHead,Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Creates a new instance of the protocol.
+            </summary>
+            <param name="head">A required parameter of the <see cref="T:Demo3D.Net.ProtocolInstance"/> constructor.</param>
+            <param name="protocolAddress">The address of the new connection.</param>
+            <returns>A new instance of the protocol.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection">
+            <summary>
+            An instance of one connection to RobotStudio, using the <see cref="T:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol"/>.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.InternalRunning">
+            <summary>
+            Returns true if the connection has been established.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.InternalOpenAsync(System.Boolean,Demo3D.Net.Flags)">
+            <summary>
+            Connects to the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="flags">The flags used to open the connection.</param>
+            <returns>Nothing.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.InternalClose">
+            <summary>
+            Disconnects from the server.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#AddressType">
+            <summary>
+            Returns the .Net type of the addresses expected by this protocol.
+            The type must implement <see cref="T:Demo3D.PLC.Comms.IAddress"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#GetTagAsync(System.Boolean,Demo3D.PLC.Comms.IAddress)">
+            <summary>
+            Returns an object for accessing a tag in the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="address">The address of the tag (the symbol).</param>
+            <returns>A <see cref="T:Demo3D.PLC.Comms.Tag.DirectTag"/> object for accessing the tag.</returns>
+            <remarks>
+            The type of <paramref name="address"/> will be the type returned by
+            <see cref="P:Demo3D.PLC.Comms.Tag.IDirectTagAccessService.AddressType"/> above.
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalReadV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored read request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>Returns null to revert to sequential IO.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalWriteV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored write request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>Returns null to revert to sequential IO.</returns>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioControllerProtocol.RobotStudioConnection.Demo3D#PLC#Comms#Tag#INotifyDirectTagAccessService#CanSubscribe">
+            <summary>
+            Returns true if data changes can be subscribed to.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.IRobotStudioAddress">
+            <summary>
+            Represents a basic RobotStudio tag server address.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.ClientType">
+            <summary>
+            Specifies the protocol type used by a connected client.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioClient.ReadSymbols">
+            <summary>
+            Request and read symbols from server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioClient.GetTag(Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol)">
+            <summary>
+            Create tag from symbol.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioClient.ReleaseTag(Demo3D.RobotFramework.RobotStudio.RobotStudioTag)">
+            <summary>
+            Tag disposal.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioClient.ConvertToTagType(Demo3D.PLC.Comms.Tag.Tag,System.String)">
+            <summary>
+            Change string value to its actual type.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol">
+            <summary>
+            A RobotStudio tag server symbol.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol.DataType">
+            <summary>
+            The data type of the symbol.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol.AllowedAccess">
+            <summary>
+            The access allowed for this symbol.
+            </summary>
+            <remarks>
+            Overriding this is optional (the default implementation returns Bidirectional), but
+            if the address implies the access, then returning it can help the user.
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol.#ctor(Demo3D.PLC.Comms.IBrowseItem,System.String,Demo3D.PLC.Comms.AccessRights,System.Type)">
+            <summary>
+            Inherits from BrowseItemBase(IBrowseItem parent, string name, bool isItem [true], bool isBranch [false]); 
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioSymbol.GetDataType(Demo3D.PLC.Comms.DataType@,System.Boolean@)">
+            <summary>
+            Returns the data type for this symbol.
+            </summary>
+            <param name="type">Returns the symbol type (or null if not known).</param>
+            <param name="stronglyTyped">Return true if this type is definitive.</param>
+            <remarks>
+            Overriding this is optional, but it allows the symbol to dictate the tag data type.
+            If the data type of a particular symbol cannot be determined, then you can return null.
+            </remarks>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.Extensions">
+            <summary>
+            Helper class.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.Extensions.Ping(System.Net.IPAddress)">
+            <summary>
+            Pings an <see cref="T:System.Net.IPAddress"/>.
+            </summary>
+            <param name="address">The address to ping.</param>
+            <returns>True if reply received, False if not.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioLauncher">
+            <summary>
+            Registers the RobotStudio tag server protocols when instantiated.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.RobotStudioTag">
+            <summary>
+            Access to a RobotStudio tag.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotStudio.RobotStudioTag.Value">
+            <summary>
+            The current value of the tag.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioTag.UpdateValue(Demo3D.PLC.Comms.Tag.DirectTag.BatchNotify,System.Object)">
+            <summary>
+            Called by Server.RunSimulator to update the value of the tag.
+            </summary>
+            <param name="batchNotify">An object used to batch tag value updates together.</param>
+            <param name="value">The new value of the tag.</param>
+            <param name="signal">A trackable object.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.RobotStudioTag.Dispose">
+            <summary>
+            Called when the tag is no longer being used.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotStudio.StateObject">
+            <summary>
+            State object for reading remote data asynchronously.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.StateObject.handlerSocket">
+            <summary>
+            Handler socket created after calling EndAccept() on the listener socket.
+            </summary>        
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.StateObject.BufferSize">
+            <summary>
+            Size of receive buffer.  
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.StateObject.buffer">
+            <summary>
+            Receive buffer. 
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotStudio.StateObject.sb">
+            <summary>
+            Received data string.  
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.TcpClientBase.Disonnect">
+            <summary>
+            Send an asynchronous close request to the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.TcpClientBase.Connect">
+            <summary>
+            Attempts to establish an asynchronous connection to the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotStudio.TcpClientBase.SendCloseInstruction">
+            <summary>
+            Called when Connected changed from true to false to cleanly terminate the connection to the server.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.ExhaustiveRobotSolver">
+            <summary>
+            Exhaustive Robot Solver.
+            </summary>
+            <remarks>
+            Gradient-based solvers converge to the nearest local minima by following the gradient down.
+            We can use this property of "well-behaved" solvers to discover all possible solutions to
+            simple industrial robots without closed loops.
+            
+            Angle limits pose a problem when attempting to solve robots. The issue is that angle limits
+            introduce non-convexity into the problem, even when the robot doesn't contain closed loops.
+            This non-convexity can cause the solver to stop at a limit without achieving the goal, even
+            when that goal is achievable by going the other way round.
+            
+            Gradient-based solvers don't climb against the gradient. Therefore, even open-chain robots
+            with limits are only solvable to a local minima in a single pass of the solver. However, we
+            should be able to discover both minima for a single revolute joint if we perform two passes
+            of the solver, providing that the first pass starts at the lower limit and the second pass
+            at the upper limit. This is only possible for "well-behaved" solvers.
+            
+            For robots with n joints, we must perform 2^n passes of the solver. This might seem
+            problematic, but most robots have fewer than 7 joints. This should be possible for real-time
+            simulation if there are a finite number of targets, the solver is efficient and we cache the
+            solutions.
+            
+            Finally, it's important to note that this method exploits a property of well-behaved
+            gradient-based solvers. However, most gradient-based solvers are not strictly well-behaved.
+            Therefore, this method may not discover all possible solutions, but it should discover most
+            solutions or at least a solution that satisfies a feasible goal.
+            
+            See D-9974 for further details.
+            </remarks>
+            <exclude />
+        </member>
+        <member name="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.#ctor(Demo3D.Visuals.KJE.MechanismAspect,Demo3D.Visuals.KJE.KinematicLink,Microsoft.DirectX.Matrix,System.Int32,System.Int32)">
+            <summary>
+            Constructor.
+            </summary>
+            <remarks>
+            You can set <paramref name="stopCount"/> to 1 in order to stop after discovering a
+            single solution that satisfies the goal. Otherwise, to consider all possible solutions,
+            set this to at least 2^n, where n is the number of forward kinematic revolute joints.
+            </remarks>
+            <param name="mechanism">The mechanism aspect.</param>
+            <param name="link">The link for the TCP.</param>
+            <param name="localTcp">The transform for the TCP local to the link.</param>
+            <param name="cacheCapacity">The maximum number of solution sets to cache.</param>
+            <param name="stopCount">The cardinality for the solution set at which to stop.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.Solve(Microsoft.DirectX.Matrix,System.Double,System.Double,System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Exhaustively solves the robot.
+            </summary>
+            <remarks>
+            Two matrices are considered equal if their origins are closer than the specified
+            distance tolerance (in meters) and the angle between their frames is closer than the
+            specified angle tolerance (in radians). These tolerances are used to classify a solution
+            as satisfying the target. They are also used to lookup solutions from a cache.
+            
+            Ensure that <see cref="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.GenerateCombinations"/> is called before calling this function.
+            </remarks>
+            <param name="target">The target matrix in the local space of the mechanism.</param>
+            <param name="distanceTolerance">The distance tolerance for comparing matrices.</param>
+            <param name="angleTolerance">The angle tolerance for comparing matrices.</param>
+            <returns>The solution closest to the robot's current configuration.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.AllSolutions(Microsoft.DirectX.Matrix,System.Double,System.Double,Demo3D.RobotFramework.RobotController)">
+            <summary>
+            Exhaustively solves the robot.
+            </summary>
+            <remarks>
+            Two matrices are considered equal if their origins are closer than the specified
+            distance tolerance (in meters) and the angle between their frames is closer than the
+            specified angle tolerance (in radians). These tolerances are used to classify a solution
+            as satisfying the target. They are also used to lookup solutions from a cache.
+            
+            Ensure that <see cref="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.GenerateCombinations"/> is called before calling this function.
+            </remarks>
+            <param name="target">The target matrix in the local space of the mechanism.</param>
+            <param name="distanceTolerance">The distance tolerance for comparing matrices.</param>
+            <param name="angleTolerance">The angle tolerance for comparing matrices.</param>
+            <returns>All unique solutons.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.GenerateCombinations">
+            <summary>
+            Generates the set of starting points in order to exhaustively find all solutions.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ExhaustiveRobotSolver.GenerateCombinations(System.Collections.Generic.IEnumerable{Demo3D.Visuals.KJE.KinematicJoint})">
+            <summary>
+            Generates the set of starting points in order to exhaustively find all solutions.
+            </summary>
+            <remarks>
+            You should use this function if you don't want to consider all inverse kinematic
+            revolute joints.
+            </remarks>
+            <param name="joints">The set of joints that should be considered.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.AngleBetween(Microsoft.DirectX.Vector3,Microsoft.DirectX.Vector3)">
+            <summary>
+            Returns the angle in radians between two 3D vectors.
+            </summary>
+            <param name="v1">The first vector.</param>
+            <param name="v2">The second vector.</param>
+            <returns>The angle in radians between the first and second vectors.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.SubtractAndScale(System.Double[],System.Double[],System.Double,System.Double[],Demo3D.Visuals.KJE.Parameter[])">
+            <summary>
+            Helper extension method for calculating parameter value increments in PTP moves. There is a reliance on
+            elements being in the same order for each of the array arguments.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.Subtract(System.Double[],System.Double[],Demo3D.Visuals.KJE.Parameter[])">
+            <summary>
+            Helper extension method for calculating parameter value differences. There is a reliance on
+            elements being in the same order for each of the array arguments.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.SubtractAndSimplify(Microsoft.DirectX.Vector3,Microsoft.DirectX.Vector3)">
+            <summary>
+            Helper extension method for calculating rotation increments in Lin Moves. Given a target and current rotation, return the angular differences
+            between each of the three axis, taking the shortest way around the unit circle.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.NormalizeAngularValue(System.Double@)">
+            <summary>
+            Normalize an angular value such that its magnitude is less than 180 degrees.
+            </summary>
+            <param name="angle"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.GeneralHelper.Register(System.String,Demo3D.Net.Protocol)">
+            <summary>
+            Registers the protocol. You should call this method once from your code at start-up.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.ConnectorConfiguratorViewModel.View">
+            <summary>
+            The view that <see cref="T:Demo3D.RobotFramework.ConnectorConfiguratorViewModel"/> acts as the DataContext to.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.ConnectorConfiguratorViewModel.OwnerVisual">
+            <summary>
+            Reference to the Demo3D Visual that owns this Window.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.ConnectorConfiguratorViewModel.ConnectorName">
+            <summary>
+            Connector name given to the <see cref="T:Demo3D.Visuals.Connector"/> managed by <see cref="T:Demo3D.RobotFramework.ConnectorConfiguratorViewModel"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.LocRot.GetHashCode">
+            <summary>
+            Returns the hash code for this instance.
+            </summary>
+            <returns>The hash code.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.HashCodeHelper.CombineHashCodes(System.Int32,System.Int32)">
+            <summary>
+            Combines two hash codes, useful for combining hash codes of individual vector elements
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.IMechanismManager">
+            <summary>
+            Provides access to the mechanism manager.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IMechanismManager.CacheInitialParameterModesAndPrepareForSolve">
+            <summary>
+            Caches the initial modes of each joint in the robot mechanism and then sets all forward kinematic joints to inverse kinematic.
+            This method should be called before invoking the robot solver. <see cref="M:Demo3D.RobotFramework.IMechanismManager.RestoreInitialParameterModes"/> should be called once finished.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IMechanismManager.RestoreInitialParameterModes">
+            <summary>
+            Restores the parameter modes of each joint in the robot mechanism to their initial state.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IMechanismManager.ApplySolution(System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Manually apply a solution to the robot mechanism. Only Forward Kinematic joints will be updated. This method will not manually step the robot mechanism.
+            </summary>
+            <param name="solution">The solution.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IMechanismManager.PoseToSolution(System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Manually apply a solution to the robot mechanism. Only Forward Kinematic joints will be updated. This method will manually step the robot mechanism but only if the model is not running.
+            </summary>
+            <param name="solution">The solution.</param>
+        </member>
+        <member name="P:Demo3D.RobotFramework.ContMoveDescriptor.FirstTarget">
+            <summary>
+            The first target of a continuous move.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.MotorAngleUnits">
+            <summary>
+            Enumeration containing supported angle units for the robot motor aspect.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.MotorDistanceUnits">
+            <summary>
+            Enumeration containing supported distance units for the robot motor aspect.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotMotorAspect">
+            <summary>
+            Base aspect representing a robot motor.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.AngularRobotMotorAspect">
+            <summary>
+            Can be added to a visual that has a <see cref="T:Demo3D.Visuals.KJE.KinematicRevoluteJoint"/> or <see cref="T:Demo3D.Visuals.KJE.KinematicCylindricalJoint"/> to represent an angular robot motor.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.LinearRobotMotorAspect">
+            <summary>
+            Can be added to a visual that has a <see cref="T:Demo3D.Visuals.KJE.KinematicPrismaticJoint"/> or <see cref="T:Demo3D.Visuals.KJE.KinematicCylindricalJoint"/> to represent a linear robot motor.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.IRobotSolver">
+            <summary>
+            Provides access to the robot solver.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.IRobotSolver.Controller">
+            <summary>
+            Robot controller.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IRobotSolver.GetCurrentSolution">
+            <summary>
+            Returns the current mechanism solution.
+            </summary>
+            <returns>The current solution.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.IRobotSolver.GetExhaustiveSolution(System.Object,System.Int32,System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]},System.Boolean)">
+            <summary>
+            Returns the exhaustive solution for the given target, or null if no solution exists.
+            </summary>
+            <param name="target">The target to solve for. Can be a <see cref="T:Demo3D.Visuals.Visual"/>, <see cref="T:Microsoft.DirectX.Vector3"/>, etc.</param>
+            <param name="stopCount">Given that an exhaustive solve can find multiple solutions, specify the number of solutions after which to stop solving. Out of these solutions, the one with the smallest angular difference from our current solution will be returned.</param>
+            <param name="bestGuess">A best guess for the solution.</param>
+            <param name="setIK">A robot's forward kinematic joints should be temporarily set to inverse kinematic prior to solving. If this parameter is true, the mode change will be handled automatically.
+            If doing consecutive solves, it may be more performant to set this to false and manage the mode change manually. Call <see cref="M:Demo3D.RobotFramework.IMechanismManager.CacheInitialParameterModesAndPrepareForSolve"/> once prior to solving. 
+            Call <see cref="M:Demo3D.RobotFramework.IMechanismManager.RestoreInitialParameterModes"/> once all solves are complete.</param>
+            <returns>The exhaustive solution</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotSolver.Solution(Demo3D.Visuals.Visual,Microsoft.DirectX.Matrix,Demo3D.Visuals.KJE.Objective,System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]},System.Boolean@)">
+            <summary>
+            Solves the mechanism without applying the solution, using the default Mechanism Solver. FK joints must be set to IK before solving. Solution validity is checked.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.TargetInfo">
+            <summary>
+            Helper class for decomposing a target to more usable components.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotToolPlate">
+            <summary>
+            Set the <see cref="P:Demo3D.Visuals.Visual.NativeObject"/> property of a visual to this class (via <see cref="P:Demo3D.Visuals.Visual.NativeTypeName"/>) to add robot tool plate related properties and behaviours to it. 
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.ConnectorConfiguratorView">
+            <summary>
+            Interaction logic for ConnectorConfiguratorView.xaml
+            </summary>
+            <summary>
+            ConnectorConfiguratorView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ConnectorConfiguratorView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.JogTarget.Visual">
+            <summary>
+            The <see cref="T:Demo3D.Visuals.Visual"/> acting as the JogTarget.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.JogTarget.App">
+            <summary>
+            The current Demo3D application.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.JogTarget.Controller">
+            <summary>
+            The JogTarget Robot's Controller.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.JogTarget.#ctor(Demo3D.Visuals.Visual,Demo3D.RobotFramework.RobotController)">
+            <summary>
+            A <see cref="P:Demo3D.Visuals.Visual.NativeObject"/> class that transforms a <see cref="T:Demo3D.Visuals.Visual"/> into a functioning RobotFramework JogTarget once assigned.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.JogTarget.SyncSolution(System.Boolean)">
+            <summary>
+            Sync the jog target frame back to the TCP frame. This should be called after solving.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.JogTarget.MoveWhileSimulationStoppedNoDraw(System.Object,System.Boolean@)">
+            <summary>
+            Use this to move the robot mechanism instantaneously to a new solution when then simulation is not running. Does not call redraw.
+            </summary>
+            <param name="target">The target to solve for.</param>
+            <param name="faulted">Returns whether an exception was caught. Can be used to safely exit from external threads.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.JogTarget.MoveWhileSimulationStoppedNoDraw(System.Object)">
+            <summary>
+            Use this to move the robot mechanism instantaneously to a new solution when then simulation is not running. Does not call redraw.
+            </summary>
+            <param name="target">The target to solve for.</param>
+        </member>
+        <member name="T:Demo3D.RobotFramework.IRobotTool">
+            <summary>
+            Defines key properties of a robot tool. Can be inherited from to create a custom tool.
+            </summary>
+            <remarks>
+            The most important detail about creating a robot framework compatible tool is that it should have a custom property named TCP, which is able to reference a visual.
+            </remarks>
+        </member>
+        <member name="P:Demo3D.RobotFramework.IRobotTool.IsActivated">
+            <summary>
+            Custom property that can be used to specify the state of the tool.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.IRobotTool.TCP">
+            <summary>
+            Custom property allowing the origin of a <see cref="T:Demo3D.Visuals.Visual"/> other than the <see cref="F:Demo3D.RobotFramework.RobotController.Tool"/> to be defined as the TCP. If null, the origin the <see cref="F:Demo3D.RobotFramework.RobotController.Tool"/> will be assumed as the TCP instead.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotTool">
+            <summary>
+            Set the <see cref="P:Demo3D.Visuals.Visual.NativeObject"/> property of a visual to this class (via <see cref="P:Demo3D.Visuals.Visual.NativeTypeName"/>) to add robot tool related properties and behaviours to it. 
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotTool.OnIsActivatedUpdated(Demo3D.Visuals.Visual,System.Boolean,System.Boolean)">
+            <summary>
+            If the new value is true, attempt to grip a nearby load. If false, attempt to release any gripped loads.
+            </summary>
+            <param name="sender">The tool visual.</param>
+            <param name="newValue">The new value.</param>
+            <param name="oldValue">The old value.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SingleConnectorObjectBase.Dispose">
+            <summary>
+            Called when script recompiled.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol">
+            <summary>
+            The Roboguide Tag Server Protocol.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.ProtocolName">
+            <summary>
+            Protocol name as seen in registry.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection">
+            <summary>
+            An instance of one connection to the Roboguide Tag Server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.#ctor(Demo3D.Net.Protocol,Demo3D.Net.ProtocolHead,Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Constructs a new <see cref="T:Demo3D.Net.ProtocolInstance"/> for the Roboguide Tag Server Protocol.
+            </summary>
+            <param name="protocol">The protocol; a required parameter of <see cref="T:Demo3D.Net.ProtocolInstance"/>.</param>
+            <param name="head">The protocol head; a required parameter of <see cref="T:Demo3D.Net.ProtocolInstance"/>.</param>
+            <param name="peerAddress">The address of the server being connected to.</param>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.InternalRunning">
+            <summary>
+            Returns true if the connection has been established.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.InternalOpenAsync(System.Boolean,Demo3D.Net.Flags)">
+            <summary>
+            Connects to the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="flags">The flags used to open the connection.</param>
+            <returns>Nothing.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.InternalClose">
+            <summary>
+            Disconnects from the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#GetSymbolTableAsync(System.Boolean)">
+            <summary>
+            Gets the servers symbol table.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <returns>The root symbol.</returns>
+            <remarks>
+            A Tag server must return a symbol table to facilitate IO.  By default etServer will connect to
+            the server (calls <see cref="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.InternalOpenAsync(System.Boolean,Demo3D.Net.Flags)"/>) before reading the symbols.
+            </remarks>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#AddressType">
+            <summary>
+            Returns the .Net type of the addresses expected by this protocol.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#IDirectTagAccessService#GetTagAsync(System.Boolean,Demo3D.PLC.Comms.IAddress)">
+            <summary>
+            Returns a object for accessing a tag in the server.
+            </summary>
+            <param name="sync">If true, the Task returned must be guaranteed to be complete.</param>
+            <param name="address">The address of the tag (the symbol).</param>
+            <returns>A <see cref="T:Demo3D.PLC.Comms.Tag.DirectTag"/> object for accessing the tag.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalReadV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored read request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>Object for performing IO.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#IVectoredTagService{Demo3D#PLC#Comms#Tag#DirectTag}#InternalWriteV(System.Collections.Generic.IReadOnlyList{Demo3D.PLC.Comms.Tag.VectoredTagRequest{Demo3D.PLC.Comms.Tag.DirectTag}})">
+            <summary>
+            Vectored write request.
+            </summary>
+            <param name="requests">List of requests.</param>
+            <returns>An object to perform IO.</returns>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.RoboguideConnection.Demo3D#PLC#Comms#Tag#INotifyDirectTagAccessService#CanSubscribe">
+            <summary>
+            Returns true if data changes can be subscribed to.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.#ctor">
+            <summary>
+            Constructs the Roboguide Tag Server Protocol.
+            </summary>
+            <remarks>
+            <para>
+            The name passed in to the <see cref="T:Demo3D.Net.Protocol"/> constructor will become the 'scheme' part of the
+            protocol address URL.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.RoboguideTagProtocol.NewInstance(Demo3D.Net.ProtocolHead,Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Creates a new instance of the protocol.
+            </summary>
+            <param name="head">A required parameter of the <see cref="T:Demo3D.Net.ProtocolInstance"/> constructor.</param>
+            <param name="protocolAddress">The address of the new connection.</param>
+            <returns>A new instance of the protocol.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Roboguide.Server">
+            <summary>
+            The Roboguide Tag Server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Server.Connect(Demo3D.RobotFramework.Roboguide.ServerAddress)">
+            <summary>
+            Connects to the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Server.Disconnect">
+            <summary>
+            Disconnects from the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Server.ReadSymbols">
+            <summary>
+            Reads the symbol table from the server.
+            </summary>
+            <returns>The symbol table.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Server.GetTag(Demo3D.RobotFramework.Roboguide.Symbol)">
+            <summary>
+            Returns a <see cref="T:Demo3D.RobotFramework.Roboguide.Tag"/> for accessing <see cref="T:Demo3D.RobotFramework.Roboguide.Symbol"/> data.
+            </summary>
+            <param name="symbol">The <see cref="T:Demo3D.RobotFramework.Roboguide.Symbol"/> to access.</param>
+            <returns>A <see cref="T:Demo3D.RobotFramework.Roboguide.Tag"/> for accessing the <see cref="T:Demo3D.RobotFramework.Roboguide.Symbol"/>.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Server.ReleaseTag(Demo3D.RobotFramework.Roboguide.Tag)">
+            <summary>
+            Called by <see cref="M:Demo3D.RobotFramework.Roboguide.Tag.Dispose"/> when the tag is no longer needed.
+            </summary>
+            <param name="tag">The <see cref="T:Demo3D.RobotFramework.Roboguide.Tag"/> being released.</param>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.ServerAddress.Controller">
+            <summary>
+            The hostname of the server.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.ServerAddress.Robot">
+            <summary>
+            The hostname of the server.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.ServerAddress.Host">
+            <summary>
+            The hostname of the server.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.ServerAddress.Port">
+            <summary>
+            The hostname of the server.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.ServerAddress.GetAddress">
+            <summary>
+            Returns a ProtocolAddress that represents the address defined by this object.
+            </summary>
+            <returns>The protocol address according to the current setting of the editor properties.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.ServerAddress.SetAddress(Demo3D.Net.ProtocolAddress)">
+            <summary>
+            Extracts protocol address properties from the ProtocolAddress given.
+            </summary>
+            <param name="address">The current address.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.ServerAddress.NextProperty">
+            <summary>
+            Returns the next property that needs to be edited to complete the address.
+            </summary>
+            <returns>The name of the property, or null.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Roboguide.Symbol">
+            <summary>
+            A symbol in the Roboguide Tag Server symbol table.
+            </summary>
+            <remarks>
+            <para>
+            A symbol in the symbol table must implement <see cref="T:Demo3D.PLC.Comms.IBrowseItem"/>.
+            <see cref="T:Demo3D.PLC.Comms.BrowseItemBase"/> is a generic implementation of <see cref="T:Demo3D.PLC.Comms.IBrowseItem"/>.
+            </para>
+            </remarks>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.Symbol.DataType">
+            <summary>
+            The data type of the symbol.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.Roboguide.Symbol.AllowedAccess">
+            <summary>
+            The access allowed for this symbol.
+            </summary>
+            <remarks>
+            Overriding this is optional (the default implementation returns Bidirectional), but
+            if the address implies the access, then returning it can help the user.
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Symbol.#ctor(Demo3D.PLC.Comms.IBrowseItem,System.String,Demo3D.PLC.Comms.AccessRights,System.Type,System.Int32,System.Int32)">
+            <summary>
+            Constructs a new symbol for the Roboguide Tag Server.
+            </summary>
+            <param name="symbolTable">The symbol table.</param>
+            <param name="name">The name of the symbol.</param>
+            <param name="access">The access rights for the symbol.</param>
+            <param name="dataType">The symbol data type.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Symbol.GetDataType(Demo3D.PLC.Comms.DataType@,System.Boolean@)">
+            <summary>
+            Returns the data type for this symbol.
+            </summary>
+            <param name="type">Returns the symbol type (or null if not known).</param>
+            <param name="stronglyTyped">Return true if this type is definitive.</param>
+            <remarks>
+            Overriding this is optional, but it allows the symbol to dictate the tag data type.
+            If the data type of a particular symbol cannot be determined, then you can return null.
+            </remarks>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Roboguide.Tag">
+            <summary>
+            A tag for accessing a Roboguide Tag Server symbol.
+            </summary>
+            <remarks>
+            <para>
+            Although a symbol table may expose many symbols, the user is likely to want to access only a subset.
+            A Tag represents a symbol that the user actually wants to access.
+            </para>
+            <para>
+            Some servers (eg OPC) access data through their 'symbol' object, and distinguish between 'connected'
+            and 'disconnected' symbols.  Symbol and Tag are equivalent concepts in Demo3D: a Demo3D Symbol being
+            the same as an OPC Symbol, and a Demo3D Tag being the same as an OPC 'connected' Symbol.
+            </para>
+            <para>
+            The <see cref="T:Demo3D.PLC.Comms.Tag.INotifyDirectTagAccessService"/> and <see cref="T:Demo3D.PLC.Comms.Tag.IDirectTagAccessService"/> use
+            <see cref="T:Demo3D.PLC.Comms.Tag.DirectTag"/> to represent a tag.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Tag.#ctor(Demo3D.RobotFramework.Roboguide.Server,Demo3D.RobotFramework.Roboguide.Symbol)">
+            <summary>
+            Constructs a new Tag.
+            </summary>
+            <param name="server">The Roboguide Tag Server.</param>
+            <param name="symbol">The symbol being accessed.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Tag.UpdateValue(Demo3D.PLC.Comms.Tag.DirectTag.BatchNotify,System.Object)">
+            <summary>
+            Called by Server.RunSimulator to update the value of the tag.
+            </summary>
+            <param name="batchNotify">An object used to batch tag value updates together.</param>
+            <param name="value">The new value of the tag.</param>
+            <param name="signal">A trackable object.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Roboguide.Tag.Dispose">
+            <summary>
+            Called when the tag is not longer being used.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.OperationMode">
+            <summary>
+            Specifies the operation mode of the robot controller.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.AngleUnits">
+            <summary>
+            Specifies standard angle units.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.MoveType">
+            <summary>
+            Specifies a move type.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.SolutionSelectionMode">
+            <summary>
+            Specifies the solution selection mode.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Edge2.GetHashCode">
+            <summary>
+            Returns the hash code for this instance.
+            </summary>
+            <returns>The hash code.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Edge3.GetHashCode">
+            <summary>
+            Returns the hash code for this instance.
+            </summary>
+            <returns>The hash code.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Triangle3.GetHashCode">
+            <summary>
+            Returns the hash code for this instance.
+            </summary>
+            <returns>The hash code.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.CommonWorkspaceView">
+            <summary>
+            Interaction logic for CommonWorkspaceView.xaml
+            </summary>
+            <summary>
+            CommonWorkspaceView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.CommonWorkspaceView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.HelpGifView">
+            <summary>
+            Interaction logic for HelpGifView.xaml
+            </summary>
+            <summary>
+            HelpGifView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.HelpGifView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.ReachZoneGenerator.ViewModel">
+            <summary>
+            The view-model.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.ReachZoneGenerator.Targets">
+            <summary>
+            A list of reach targets. 
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.ReachZoneGenerator.WaitHandle">
+            <summary>
+            Used for thread synchronization.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.ReachZoneGenerator.DimensionMap">
+            <summary>
+            An injective map which maps a 3D location to its equivalent 2D location on a derivable plane.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.ReachZoneGenerator.NewCloud">
+            <summary>
+            A group of tcp targets (stored as visuals).
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Demo3D.RobotFramework.ReachZoneGenerator.WireFrame" -->
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.#ctor(Demo3D.RobotFramework.ReachZoneGeneratorViewModel)">
+            <summary>
+            Constructor.
+            </summary>
+            <param name="viewModel">The view-model.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.GetCombinations(Demo3D.RobotFramework.RobotController,System.Threading.CancellationToken)">
+            <summary>
+            Obtain a list of robot poses/solutions by systematically evaluating all joint permutations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="token">The cancellation token.</param>
+            <returns>A list of robot poses/solutions.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.CreateReachZone(System.Threading.CancellationToken,Demo3D.RobotFramework.RobotController,Demo3D.Visuals.Visual)">
+            <summary>
+            Run this method asynchronously to create the reach zone.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.OnTargetAdded(Demo3D.RobotFramework.LocRot,System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Called each time a target is added to <see cref="F:Demo3D.RobotFramework.ReachZoneGenerator.Targets"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.FindTargets(Demo3D.RobotFramework.RobotController,System.Threading.CancellationToken)">
+            <summary>
+            Create a virtual collection of tcp targets by looping systematically through robot joint combinations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="token">The cancellation token.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.CreateSpheres(Demo3D.RobotFramework.RobotController,Demo3D.RobotFramework.AlphaShape3D)">
+            <summary>
+            Create a physical collection of tcp targets (<see cref="T:Demo3D.Visuals.SphereVisual"/>s) by looping systematically through robot joint combinations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="alphaShape">The alpha shape.</param>
+            <returns>A list of <see cref="T:Demo3D.Visuals.SphereVisual"/>s.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.CreateVisuals(Demo3D.RobotFramework.RobotController,Demo3D.RobotFramework.AlphaShape2D)">
+            <summary>
+            Create a physical collection of tcp targets (<see cref="T:Demo3D.Visuals.Visual"/>s) by looping systematically through robot joint combinations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="alphaShape">The alpha shape.</param>
+            <returns>A list of <see cref="T:Demo3D.Visuals.Visual"/>s.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.ProcessAlpha(System.Double,System.Threading.CancellationToken)">
+            <summary>
+            Perform 2D alpha shape optimization on <see cref="F:Demo3D.RobotFramework.ReachZoneGenerator.Targets"/> using the given alpha value.
+            </summary>
+            <param name="alpha">The alpha value.</param>
+            <param name="token">the cancellation token.</param>
+            <returns>The 2D alpha shape.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.ProcessAlpha3D(System.Double,System.Threading.CancellationToken)">
+            <summary>
+            Perform 3D alpha shape optimization on <see cref="F:Demo3D.RobotFramework.ReachZoneGenerator.Targets"/> using the given alpha value.
+            </summary>
+            <param name="alpha">The alpha value.</param>
+            <param name="token">the cancellation token.</param>
+            <returns>The 3D alpha shape.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGenerator.CleanUp(Demo3D.RobotFramework.RobotController,System.Exception)">
+            <summary>
+            Clean up reach zone generator state.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="e">The exception.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorDelta.FindTargets(Demo3D.RobotFramework.RobotController,System.Threading.CancellationToken)">
+            <summary>
+            Create a virtual collection of tcp targets by looping systematically through robot joint combinations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="token">The cancellation token.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorDelta.FindTargetsCommon(Demo3D.RobotFramework.RobotController,System.Threading.CancellationToken)">
+            <summary>
+            Create a virtual collection of tcp targets by looping systematically through robot joint combinations.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="token">The cancellation token.</param>
+        </member>
+        <member name="T:Demo3D.RobotFramework.ReachZoneGeneratorScara">
+            <summary>
+            A scara robot has the following definitive features:
+            - Two revolute joints which we will call AXIS1 and AXIS2. 
+            - EITHER a third cylindrical joint, or a combination of a revolute joint and a prismatic joint. We are only interested in the prismatic component.
+              We will call this PRISMATIC.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorViewModel.EnableAnimateControls(System.Boolean)">
+            <summary>
+            Call this to enable or disable UI controls in the Animate page group. 
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorViewModel.StartCloudCreation">
+            <summary>
+            Call this to start cloud creation.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorViewModel.CancelCloudCreation">
+            <summary>
+            Call this to cancel cloud creation token, if it exists.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorViewModel.DeleteCloud">
+            <summary>
+            Call this to delete the cloud of a robot, if it exists.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorViewModel.GetReachZoneName(Demo3D.RobotFramework.RobotController)">
+            <summary>
+            Get the cloud name associated with the given controller.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.#ctor(Demo3D.RobotFramework.RobotController,Demo3D.RobotFramework.IProgressReporter)">
+            <summary>
+            Constructor.
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="progress">An object that can be used to report progress.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.GetSolutionPermutations(System.Threading.CancellationToken,System.Collections.Generic.Dictionary{System.String,System.Int32})">
+            <summary>
+            Find all solution permutations by taking into account robot FK joints.
+            </summary>
+            <param name="token">The cancellation token.</param>
+            <returns>List of solutions.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.AddJointCombinations(Demo3D.Visuals.KJE.KinematicJoint,System.Collections.Generic.List{System.Double},System.Threading.CancellationToken)">
+            <summary>
+            Inflate the current <see cref="P:Demo3D.RobotFramework.SolutionCreator.Combinations"/> list and expand the solution set to account for an additional joint. <see cref="T:Demo3D.Visuals.KJE.KinematicCylindricalJoint"/>s will only ever have their initial values.
+            </summary>
+            <param name="joint">The new joint.</param>
+            <param name="values">The joint parameter values.</param>
+            <param name="token">The cancellation token.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.FindJointValues(Demo3D.Visuals.KJE.KinematicJoint,Demo3D.Visuals.KJE.Parameter,System.Boolean)">
+            <summary>
+            Return a list of joint values that lie between parameter limits, if any. Prismatic joints must have limits. Revolute joints without limits will be treated as if their angular limit difference was 360.
+            </summary>
+            <param name="j">The kinematic joint.</param>
+            <param name="p">The parameter.</param>
+            <param name="isLocked">If locked, include only the initial value.</param>
+            <returns>A list of joint values.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.FindJointValues(Demo3D.Visuals.KJE.KinematicJoint,Demo3D.Visuals.KJE.Parameter,System.Boolean,System.Int32)">
+            <summary>
+            Return a list of joint values that lie between parameter limits, if any. Prismatic joints must have limits. Revolute joints without limits will be treated as if their angular limit difference was 360.
+            </summary>
+            <param name="j">The kinematic joint.</param>
+            <param name="p">The parameter.</param>
+            <param name="isLocked">If locked, include only the initial value.</param>
+            <param name="targetDivisionCount">The target number of divisions. May end up being constrained by the internal resolution limit.</param>
+            <returns>A list of joint values.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.SolutionCreator.AddNewPermutation(System.Collections.Generic.List{System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]}},Demo3D.Visuals.KJE.KinematicJoint,Demo3D.Visuals.KJE.Parameter,System.Threading.CancellationToken)">
+            <summary>
+            Expand the solution set by modifying the value(s) of an exising joint, or adding a new joint entirely. <see cref="P:Demo3D.RobotFramework.SolutionCreator.Combinations"/>
+            </summary>
+            <param name="j">The joint that owns the new parameter.</param>
+            <param name="p">The new parameter.</param>
+            <param name="existingSolutions">The original solution set.</param>
+            <param name="token">The cancellation token.</param>
+            <returns>The expanded solution set.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.ChangeLog">
+            <summary>
+            Interaction logic for ChangeLog.xaml
+            </summary>
+            <summary>
+            ChangeLog
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.ChangeLog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.JogControlView">
+            <summary>
+            Interaction logic for JogControl.xaml
+            </summary>
+            <summary>
+            JogControlView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.JogControlView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.IJogControl">
+            <summary>
+            Provides access to the jog control.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.IJogControl.ApplyTranslationIncrement(System.Double,Demo3D.Common.Axis,Demo3D.Visuals.Visual)">
+            <summary>
+            Translates the robot TCP about the axis of a frame by an amount specified by the increment.
+            </summary>
+            <param name="increment">Increment to translate (mm).</param>
+            <param name="axis">Translation axis.</param>
+            <param name="customFrame">Translation frame (origin of specified visual).</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.IJogControl.ApplyRotationIncrement(System.Double,Demo3D.Common.Axis,Demo3D.Visuals.Visual)">
+            <summary>
+            Rotates the robot TCP about the axis of a frame by an amount specified by the increment.
+            </summary>
+            <param name="increment">Increment to rotate (degrees).</param>
+            <param name="axis">Rotation axis.</param>
+            <param name="customFrame">Rotation frame (origin of specified visual).</param>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.PathManagerView">
+            <summary>
+            Interaction logic for PathManagerView.xaml
+            </summary>
+            <summary>
+            PathManagerView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.IPathManager">
+            <summary>
+            Provides access to the path manager.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.IPathManager.Controller">
+            <summary>
+            Robot controller.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.AddInstruction">
+            <summary>
+            Add a new robot move instruction.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.CreateRobotMoveInstruction(Demo3D.Visuals.Visual,System.Nullable{System.Int32})">
+            <summary>
+            Create a new robot move instruction.
+            </summary>
+            <param name="pathContainer">The parent visual of the robot move instruction.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.DeleteInstruction">
+            <summary>
+            Delete the selected robot move instruction.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.UpdatePathsItemsSource">
+            <summary>
+            Update the paths items source by looking at the path cache container's children.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.FindCreatePathCacheContainer">
+            <summary>
+            Find or create the path cache container visual.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.FindCreatePathCache(System.String)">
+            <summary>
+            Return the path cache visual with given name, creating it if it doesn't exist.
+            </summary>
+            <param name="pathName">The path name.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.FindPathCache(System.String)">
+            <summary>
+            Return the path cache visual with the given name, or null if it doesn't exist.
+            </summary>
+            <param name="pathName">The path name.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.PopulatePathManagerListView">
+            <summary>
+            Populate the path manager list view with robot move instructions, using cached data.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.PathManagerViewModel.RecalculatePathIndices">
+            <summary>
+            Recalculate path indices. This is as simple as running through each item in the collection and setting the index to its position.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.RobotMoveInstruction">
+            <summary>
+            Represents a robot move instruction.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.JointSliderView">
+            <summary>
+            Interaction logic for JointSliderView.xaml
+            </summary>
+            <summary>
+            JointSliderView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.JointSliderView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.RobotControllerPanelView">
+            <summary>
+            Interaction logic for RobotControllerPanelView.xaml
+            </summary>
+            <summary>
+            RobotControllerPanelView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.RobotControllerPanelView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.JointSliderViewModel.Joint">
+            <summary>
+            The <see cref="T:Demo3D.Visuals.KJE.KinematicJoint"/> represented by this slider.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.JointSliderViewModel.Parameter">
+            <summary>
+            The <see cref="T:Demo3D.Visuals.KJE.Parameter"/> controlled by this slider.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.JointSliderViewModel.RemoveHandlers">
+            <summary>
+            In particular, the Parameter events should be manually unsubscribed from.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.IRobotControllerPanel">
+            <summary>
+            Provides access to the robot controller panel.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.IRobotControllerPanel.Controller">
+            <summary>
+            Robot controller.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.IRobotControllerPanel.TeachPendant">
+            <summary>
+            Teach pendant.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorView">
+            <summary>
+            Interaction logic for SolutionSelectorView.xaml
+            </summary>
+            <summary>
+            SolutionSelectorView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.ISolutionSelector">
+            <summary>
+            Provides access to the solution selector.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.Controller">
+            <summary>
+            The robot controller.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.Teachpoint">
+            <summary>
+            The teachpoint that stores the solution.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.Solutions">
+            <summary>
+            A collection of all the viable solutions.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.BestSolution">
+            <summary>
+            This collection should only ever contain one item, which corresponds to the best solution. 
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.SelectedSolution">
+            <summary>
+            The currently selected solution in the UI. This solution is displayed in the UI datagrid.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.StoredSolutionAlias">
+            <summary>
+            The alias string that represents the currently stored solution.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.#ctor(Demo3D.RobotFramework.RobotController,Demo3D.RobotFramework.RobotControllerPanel.Teachpoint)">
+            <summary>
+            Instantiate a new <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel"/> that will act as the datacontext to a <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorView"/>
+            </summary>
+            <param name="controller">The robot controller.</param>
+            <param name="teachpoint">The selected teachpoint.</param>        
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.CalculateSolutions(Demo3D.RobotFramework.RobotControllerPanel.Teachpoint)">
+            <summary>
+            Calculate solution for the selected teachpoint.
+            </summary>
+            <param name="teachpoint">The selected teachpoint.</param>        
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.PoseToSelected">
+            <summary>
+            Set the robot pose to the selected solution.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.SelectStoredSolution">
+            <summary>
+            Select the stored solution.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.OverwriteStoredSolution">
+            <summary>
+            Overwrite the stored solution.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.ResetSelectedSolution">
+            <summary>
+            Reset a selected solution to its initial state.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel.CreateSolutionAlias(System.Collections.Generic.Dictionary{System.String,System.Double})">
+            <summary>
+            Create the alias string that represents the solution.
+            </summary>
+            <param name="solution">The stored solution.</param>
+            <returns>The alias string that represents the solution.</returns>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor">
+            <summary>
+            Wrapper for a robot solution. Two formats are avilable: The default format Key = KinematicJoint | Value = double[], and the lite format Key = string | Value = double.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.ViewModel">
+            <summary>
+            The parent viewmodel.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLite">
+            <summary>
+            The solution given as a dictionary of parameter name value pairs.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLiteSorted">
+            <summary>
+            The solution given as an alphabetically sorted dictionary of parameter name value pairs.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLiteOriginal">
+            <summary>
+            The initial <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLite"/>.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Solution">
+            <summary>
+            The solution given as a dictionary of kinematic joint value[] pairs.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionAsString">
+            <summary>
+            The solution represented as a detailed string.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.AliasAdvanced">
+            <summary>
+            The alias string that represents the solution, with additional cosmetic customization support.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.AliasSimple">
+            <summary>
+            The alias string that represents the solution.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.#ctor(Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel,System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Instantiate a <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor"/> from a <paramref name="solution"/>.
+            </summary>
+            <param name="viewModel"></param>
+            <param name="solution"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.#ctor(Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorViewModel,System.Collections.Generic.Dictionary{System.String,System.Double})">
+            <summary>
+            Instantiate a <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor"/> from a <paramref name="solutionLite"/>. <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Solution"/> is empty until <see cref="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLiteToSolution(Demo3D.RobotFramework.RobotController)"/> is called.
+            </summary>
+            <param name="viewModel"></param>
+            <param name="solutionLite"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLiteToSolution(Demo3D.RobotFramework.RobotController)">
+            <summary>
+            Convert <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLite"/> to <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Solution"/>.
+            </summary>
+            <param name="controller">The robot controller.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionToSolutionLite">
+            <summary>
+            Convert <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Solution"/> to <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLite"/>.
+            </summary>
+            <param name="controller">The robot controller.</param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLiteToSolution(System.Collections.Generic.Dictionary{System.String,System.Double},Demo3D.RobotFramework.RobotController)">
+            <summary>
+            Convert <paramref name="solutionLite"/> to a Solution.
+            </summary>
+            <param name="solutionLite"></param>
+            <param name="controller">The robot controller.</param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionToSolutionLite(System.Collections.Generic.Dictionary{Demo3D.Visuals.KJE.KinematicJoint,System.Double[]})">
+            <summary>
+            Convert <paramref name="solution"/> to a solutionLite.
+            </summary>
+            <param name="solution"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.CreateSolutionAlias">
+            <summary>
+            Create <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.AliasAdvanced"/> and <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.AliasSimple"/> from <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.SolutionLite"/>.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Add360(System.String)">
+            <summary>
+            Add 360 to parameter solution value.
+            </summary>
+            <param name="parameterName"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.SolutionDescriptor.Subtract360(System.String)">
+            <summary>
+            Subtract 360 from paramter solution value.
+            </summary>
+            <param name="parameterName"></param>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.TeachPendantView">
+            <summary>
+            Interaction logic for TeachPendantView.xaml
+            </summary>
+            <summary>
+            TeachPendantView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachPendantView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.ITeachPendant">
+            <summary>
+            Provides access to the teach pendant.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachPendant.Controller">
+            <summary>
+            Robot controller.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachPendant.JogControl">
+            <summary>
+            Jog control.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachPendant.TeachpointManager">
+            <summary>
+            Teachpoint manager.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerView">
+            <summary>
+            Interaction logic for TeachpointManagerView.xaml
+            </summary>
+            <summary>
+            TeachpointManagerView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager">
+            <summary>
+            Provides access to the teachpoint manager.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.Controller">
+            <summary>
+            Robot controller.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.PathManager">
+            <summary>
+            Path manager.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.Teachpoints">
+            <summary>
+            The collection of teachpoint currently being managed by the teachpoint manager.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.CreateTeachpoint(Microsoft.DirectX.Vector3,Microsoft.DirectX.Vector3,System.Boolean)">
+            <summary>
+            Create a teachpoint at the specified world location and rotation. Creation will be refused if no solution exists.
+            </summary>
+            <param name="worldLocation">The teachpoint world location.</param>
+            <param name="worldRotation">The teachpoint world rotation.</param>
+            <param name="setIK">A robot's forward kinematic joints should be temporarily set to inverse kinematic prior to solving. Since this method includes a solving stage, if this parameter is true, the mode change will be handled automatically.
+            If creating consecutive teachpoints, it may be more performant to set this to false and manage the mode change manually. Call <see cref="M:Demo3D.RobotFramework.IMechanismManager.CacheInitialParameterModesAndPrepareForSolve"/> once prior to teachpoint creation. 
+            Call <see cref="M:Demo3D.RobotFramework.IMechanismManager.RestoreInitialParameterModes"/> once all teachpoints have been created.</param>
+            <returns>The created teachpoint.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.Rescan">
+            <summary>
+            Scan the scene for teachpoints belonging to this controller. Add new <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.Teachpoint"/>s that were found by the scan to the <see cref="P:Demo3D.RobotFramework.RobotControllerPanel.ITeachpointManager.Teachpoints"/> collection, and Remove and Dispose <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.Teachpoint"/>s that no longer exist.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel.ShowSolutionSelector">
+            <summary>
+            Reinstantiates the view model and displays the <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.SolutionSelectorView"/>. 
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel.SearchAndInstantiate">
+            <summary>
+            Search the visuals in the scene for TeachPoints. If found, and they belong to this controller/robot, instantiate them.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel.SearchOnly">
+            <summary>
+            Search the visuals in the scene for TeachPoints.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel.InstantiateTeachpoint(Demo3D.Visuals.SphereVisual)">
+            <summary>
+            Instantiate a Teachpoint from a starting visual by subscribing handlers and setting NativeObject type.
+            </summary>
+            <param name="sphereVisual"> The visual to be encapsulated by the Teachpoint </param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel.AddTeachpoint(Microsoft.DirectX.Vector3,Microsoft.DirectX.Vector3,System.Collections.Generic.Dictionary{System.String,System.Double})">
+            <summary>
+            Add a Teachpoint object to the collection and also the scene. A Teachpoint encapsulates a SphereVisual with a unique Guid custom property called TPID.
+            </summary>
+            <param name="location"> The world location of the SphereVisual. </param>
+            <param name="rotation"> The world rotatation of the SphereVisual. </param>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotControllerPanel.Teachpoint">
+            <summary>
+            Represents a teachpoint object, created and managed by <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.TeachpointManagerViewModel"/>.
+            Teachpoint is both a NativeObject type assigned to a <see cref="T:Demo3D.Visuals.SphereVisual"/> and a wpf collection item. 
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.ColorPicker">
+            <summary>
+            Interaction logic for ColorPicker.xaml
+            </summary>
+            <summary>
+            ColorPicker
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.Wpf.ColorPicker.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.CanAdd360Converter">
+            <summary>
+            Returns true if adding 360 to parameter value does not violate limits. Returns false otherwise.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.CanSubtract360Converter">
+            <summary>
+            Returns true if subtracting 360 from parameter value does not violate limits. Returns false otherwise.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.SigFigConverter">
+            <summary>
+            Default numeric converter with no offset.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.MagnitudeScalingConverter">
+            <summary>
+            Default numeric converter with no offset.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.DataGridNumericColumn">
+            <summary>
+            DataGridTextColumn extension class that only excepts integers.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.DataGridExt">
+            <summary>
+            DataGrid extension class with a new Sorted event.
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.DragAndDropListView`1">
+            <summary>
+            https://stackoverflow.com/questions/3350187/wpf-c-rearrange-items-in-listbox-via-drag-and-drop
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="T:Demo3D.RobotFramework.Wpf.DragDropExtension">
+            <summary>
+            Provides extended support for drag drop operation
+            https://weblogs.asp.net/akjoshi/Attached-behavior-for-auto-scrolling-containers-while-doing-drag-amp-drop
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.ReachZoneGeneratorView">
+            <summary>
+            Interaction logic for ReachZoneGeneratorView.xaml
+            </summary>
+            <summary>
+            ReachZoneGeneratorView
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.ReachZoneGeneratorView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:Demo3D.RobotFramework.RobotController">
+            <summary>
+            Emulate3D CITM Robot Controller. In most cases, an instance of this class will be the root object when making API calls. 
+            Provides access to <see cref="T:Demo3D.RobotFramework.RobotControllerPanel.IRobotControllerPanel"/>, <see cref="T:Demo3D.RobotFramework.IMechanismManager"/>, and <see cref="T:Demo3D.RobotFramework.IRobotSolver"/> services.
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotController.Visual">
+            <summary>
+            The visual hosting the <see cref="T:Demo3D.RobotFramework.RobotController"/> native object. 
+            </summary>
+        </member>
+        <member name="F:Demo3D.RobotFramework.RobotController.App">
+            <summary>
+            The top level application interface.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.Mechanism">
+            <summary>
+            The CITM mechanism that represents our robot.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.RobotJoints">
+            <summary>
+            An array of all kinematic joints in the current mechanism.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.ForwardKinematicJoints">
+            <summary>
+            A list of forward kinematic joints in the current mechanism.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.RobotMotors">
+            <summary>
+            A dictionary of parameters and their associated robot motor aspects. If a parameter does not have an associated robot motor aspect,
+            it will not be present in the dictionary.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.RobotSolver">
+            <summary>
+            Helper class that provides methods for solving robot kinematics.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.MechanismManager">
+            <summary>
+            Helper class that provides methods for managing the robot mechanism.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.RobotControllerPanel">
+            <summary>
+            Robot controller panel.
+            </summary>
+        </member>
+        <member name="P:Demo3D.RobotFramework.RobotController.TCP">
+            <summary>
+            The visual whose origin acts as the Tool Center Point.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.ToggleJogTarget">
+            <summary>
+            Adds or removes the robot jog target.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.SetInitialRobotPose">
+            <summary>
+            Sets the initial robot pose.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.#ctor(Demo3D.Visuals.Visual)">
+            <summary>
+            Do not create an instance of this object in code. To get a reference to this object, cast the <see cref="P:Demo3D.Visuals.Visual.NativeObject"/> property of a catalog robot controller to <see cref="T:Demo3D.RobotFramework.RobotController"/> instead.
+            </summary>
+            <param name="sender"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.ScanRobot">
+            <summary>
+            Scans the robot for changes. Updates the <see cref="P:Demo3D.RobotFramework.RobotController.Mechanism"/> reference and repopulates joint information.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.ConfigureJogTarget">
+            <summary>
+            Checks for existing target on tool. Targets may require instantiating, otherwise update target references e.g. which controller it belongs to.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.ShowGui(System.Object[])">
+            <summary>
+            Shows the robot controller panel.
+            </summary>
+            <param name="args"></param>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.ShowControllerPanel">
+            <summary>
+            Reinstantiates the view-model and displays the <see cref="T:Demo3D.RobotFramework.RobotController"/> panel. 
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.MoveDiscrete(Demo3D.Visuals.Visual,System.Object,System.Collections.Generic.List{Demo3D.Visuals.Visual},System.String,System.Double)">
+            <summary>
+            Move step by step to a target via a series of path targets.
+            </summary>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.FindVelocityOfObjectOnConveyor(Demo3D.Visuals.Visual)">
+            <summary>
+            Returns the world velocity vector of an object moving along a conveyor.
+            </summary>
+            <param name="conveyor">The conveyor that the object is on.</param>
+            <returns>The world velocity vector.</returns>
+        </member>
+        <member name="M:Demo3D.RobotFramework.RobotController.DisposeListenersAll">
+            <summary>
+            Unsubscribe event handlers from all listeners.
+            </summary>
+        </member>
+        <member name="T:Demo3D.Components.Properties.Resource">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.Open_6529">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.ROBOGUIDE_16">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.Save_6530">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:Demo3D.Components.Properties.Resource.StepIn_6326">
+            <summary>
+              Looks up a localized resource of type System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

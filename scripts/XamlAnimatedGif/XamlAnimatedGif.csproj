@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>XamlAnimatedGif</AssemblyName>
+    <RootNamespace>Demo3D.Components</RootNamespace>
+    <OutputType>Library</OutputType>
+    <LangVersion>8.0</LangVersion>
+    <OutputPath>.\.build\bin\</OutputPath>
+    <ProjectGuid>{8B7E910A-2FFB-470E-8BEE-B51BC3FEE6A7}</ProjectGuid>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <EnableDefaultItems>false</EnableDefaultItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CT.CIPIO">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.AspectLibrary">
+      <Private>False</Private>
+      <ImplicitlyAdded>True</ImplicitlyAdded>
+    </Reference>
+    <Reference Include="Demo3D.Async">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Common">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.EventQueue">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.HLE">
+      <Private>False</Private>
+      <ImplicitlyAdded>True</ImplicitlyAdded>
+    </Reference>
+    <Reference Include="Demo3D.IO">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Licensing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Raw">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Renderers.Common">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Shared">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Time">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Demo3D.Xml">
+      <Private>False</Private>
+      <ImplicitlyAdded>True</ImplicitlyAdded>
+    </Reference>
+    <Reference Include="Emulate3D.FMI">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Emulate3D.SourceGenerators">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Emulate3DMesh.NET">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="HtmlAgilityPack">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PLC">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SmartEdit">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="WpfControls">
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="doc\images\Thumbnail.png" />
+    <Content Include="doc\Thumbnail.png" />
+    <Content Include="XamlAnimatedGif.dll" />
+    <Content Include="XamlAnimatedGif.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="doc\index.md" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="..\Demo3D.targets" />
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Copy SourceFiles="$(ProjectDir)XamlAnimatedGif.dll" DestinationFiles="$(TargetPath)" />
+    <Copy SourceFiles="$(ProjectDir)XamlAnimatedGif.xml" DestinationFiles="$(TargetDir)$(TargetName).xml" Condition="Exists('$(ProjectDir)XamlAnimatedGif.xml')" />
+  </Target>
+</Project>

@@ -1,0 +1,2 @@
+Server,Key,Value
+OPCUA,"Address.Address","opc.tcp://localhost:4840/"

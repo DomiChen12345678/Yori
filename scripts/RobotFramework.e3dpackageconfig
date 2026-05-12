@@ -1,0 +1,5 @@
+{
+  "Name": "Emulate3D.RobotFramework",
+  "Version": "4.6.0",
+  "PlatformVersion": ">=14.0.0.10520"
+}
